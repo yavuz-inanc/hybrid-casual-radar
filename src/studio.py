@@ -11,7 +11,7 @@ DDL = """
 CREATE TABLE IF NOT EXISTS library(game TEXT PRIMARY KEY, note TEXT, boards TEXT);
 CREATE TABLE IF NOT EXISTS folders(name TEXT PRIMARY KEY COLLATE NOCASE);
 CREATE TABLE IF NOT EXISTS palette(game TEXT PRIMARY KEY, source TEXT, bins TEXT);
-INSERT OR IGNORE INTO folders VALUES ('Prototipler'),('Mekanikler'),('Arayüz'),('Bölüm tasarımı'),('Rakipler'),('İncelenecekler');
+INSERT OR IGNORE INTO folders VALUES ('Prototypes'),('Mechanics'),('UI'),('Level design'),('Competitors'),('To review');
 """
 
 
@@ -21,9 +21,9 @@ def prepare(c):
 
 def save(c, key, note, names):
     if not isinstance(note, str) or len(note) > 10000 or not isinstance(names, list):
-        raise ValueError("Geçersiz kayıt")
+        raise ValueError("Invalid entry")
     if not c.execute("select 1 from games where id=?", (key,)).fetchone():
-        raise ValueError("Oyun bulunamadı")
+        raise ValueError("Game not found")
     names = list(
         dict.fromkeys(
             v.strip() for v in names if isinstance(v, str) and 0 < len(v.strip()) <= 50
@@ -52,7 +52,7 @@ def fetch_image(url):
 
     img = Image.open(io.BytesIO(b), formats=("JPEG", "PNG", "WEBP"))
     if img.width * img.height > 32000000:
-        raise ValueError("Piksel sınırı")
+        raise ValueError("Pixel limit exceeded")
     return img.convert("RGB")
 
 
@@ -122,7 +122,7 @@ def similar(c, source, pool):
             or (a.get("bundle") or a["id"][1:]) == (b.get("bundle") or k[1:])
         ):
             continue
-        tags = set(a["tags"]).intersection(b["tags"]) - {"Diğer"}
+        tags = set(a["tags"]).intersection(b["tags"]) - {"Other"}
         text = sum(v * features[k].get(w, 0) for w, v in features[source].items())
         if not tags and text < 0.15:
             continue

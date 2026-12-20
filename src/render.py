@@ -11,13 +11,64 @@ from store_io import ART, checked
 
 TEMPLATE = Path(__file__).with_name("page.html")
 DEFAULT_FOLDERS = [
-    "Prototipler",
-    "Mekanikler",
-    "Arayüz",
-    "Bölüm tasarımı",
-    "Rakipler",
-    "İncelenecekler",
+    "Prototypes",
+    "Mechanics",
+    "UI",
+    "Level design",
+    "Competitors",
+    "To review",
 ]
+
+
+# Older local databases use these labels. Only normalize fields the app owns.
+LEGACY_LABELS = {
+    "Temel mekanik": "Core mechanic",
+    "Basit kontrol": "Simple controls",
+    "Geliştirme veya kilit açma": "Upgrades or unlocks",
+    "Kademeli bölümler": "Level progression",
+    "Günlük içerik veya rekabet": "Daily content or competition",
+    "Takip edilen yayıncı": "Tracked publisher",
+    "Uygulama içi satın alma": "In-app purchases",
+    "Reklam": "Ads",
+    "Diğer": "Other",
+    "Tamamlandı": "Completed",
+    "Kısmi": "Partial",
+    "Başarısız": "Failed",
+    "Kesildi": "Interrupted",
+}
+
+# Storefronts can return localized labels even when queried in English.
+GENRES = {
+    "Board": ("Jogos de tabuleiro", "Brettspiele", "Masa Oyunları"),
+    "Action": ("Ação", "Aksiyon"),
+    "Adventure": ("Abenteuer", "Aventura", "Macera"),
+    "Education": ("Bildung", "Educação", "Eğitim"),
+    "Entertainment": ("Entretenimento", "Unterhaltung", "Eğlence"),
+    "Family": ("Família", "Familie", "Aile"),
+    "Casual": ("Gelegenheitsspiele", "Gündelik"),
+    "Card": ("Karten", "Cartas", "Kart"),
+    "Puzzle": ("Quebra-cabeça", "Bulmaca"),
+    "Racing": ("Corridas", "Rennsport", "Yarış"),
+    "Role-Playing": ("RPG", "Role_Playing", "Roleplaying", "Rollenspiel", "Rol Yapma"),
+    "Simulation": ("Simulação", "Simülasyon"),
+    "Sports": ("Esportes", "Spor"),
+    "Strategy": ("Strategie", "Estratégia", "Strateji"),
+    "Trivia": ("Quiz- und Denkspiele", "Trívia", "Bilgi Yarışması"),
+    "Travel": ("Reisen", "Viagens", "Seyahat"),
+    "Word": ("Palavras", "Wortspiele", "Kelime"),
+    "Music": ("Música", "Musik", "Müzik"),
+}
+GENRE_NAMES = {name: en for en, variants in GENRES.items() for name in variants}
+
+
+def english_genre(value):
+    labels = (label.strip() for label in value.replace("\xad", "").split(","))
+    genres = dict.fromkeys(
+        GENRE_NAMES.get(label, label)
+        for label in labels
+        if label not in {"", "Games", "Spiele", "Jogos", "Oyunlar"}
+    )
+    return ", ".join(genres) or "Games"
 
 
 def artwork(url):
@@ -32,7 +83,7 @@ def store_metadata(game):
     key = game["id"]
     cc = game["market"].lower()
     if not re.fullmatch("[a-z]{2}", cc):
-        raise ValueError("Geçersiz bölge")
+        raise ValueError("Invalid region")
     if re.fullmatch(r"i[0-9]{1,20}", key):
         store = "iOS"
         url = f"https://apps.apple.com/{cc}/app/id{key[1:]}"
@@ -40,23 +91,23 @@ def store_metadata(game):
         store = "Android"
         url = f"https://play.google.com/store/apps/details?id={key[1:]}&gl={cc}"
     else:
-        raise ValueError("Geçersiz mağaza kimliği")
+        raise ValueError("Invalid store ID")
     result = {
         k: game[k]
         for k in (
             "id",
             "name",
             "pub",
-            "genre",
-            "tags",
             "score",
-            "reasons",
             "palette",
             "bundle",
         )
         if k in game
     }
+    for field in ("tags", "reasons"):
+        result[field] = [LEGACY_LABELS.get(tag, tag) for tag in game.get(field, [])]
     result.update(
+        genre=english_genre(game.get("genre", "")),
         store=store,
         market=cc.upper(),
         url=url,
@@ -118,7 +169,7 @@ def render_page(snapshot):
         or html.count("RADAR_SNAPSHOT_HERE") != 1
         or html.count("RADAR_POLICY_HERE") != 1
     ):
-        raise ValueError("Geçersiz HTML şablonu")
+        raise ValueError("Invalid HTML template")
     digest = base64.b64encode(
         hashlib.sha256(scripts[0].encode("utf8")).digest()
     ).decode("ascii")

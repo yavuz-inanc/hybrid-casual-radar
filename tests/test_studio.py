@@ -15,7 +15,7 @@ class StoreTests(unittest.TestCase):
             for cc in markets.COUNTRIES
         ]
         p = markets.describe(sample, "2026-12-20")
-        self.assertEqual(p["status"], "Eksik ölçüm")
+        self.assertEqual(p["status"], "Incomplete")
         self.assertNotIn("GB", p["missing"])
         self.assertFalse(p["added"])
         self.assertIsNone(p["since"])
@@ -64,11 +64,11 @@ class StoreTests(unittest.TestCase):
 
     def test_boards(self):
         g = [dict(id="a1")]
-        studio.save(self.c, "a1", "Örnek <not>", ["Arayüz", " Demo ", "demo"])
+        studio.save(self.c, "a1", "Sample <note>", ["UI", " Demo ", "demo"])
         folders = studio.decorate(self.c, g)
         self.assertIn("Demo", folders)
-        self.assertEqual(g[0]["boards"], ["Arayüz", "Demo"])
-        self.assertEqual(g[0]["note"], "Örnek <not>")
+        self.assertEqual(g[0]["boards"], ["UI", "Demo"])
+        self.assertEqual(g[0]["note"], "Sample <note>")
         studio.save(self.c, "a1", "", [])
         self.assertEqual(
             self.c.execute("SELECT count(*) FROM library").fetchone()[0], 0

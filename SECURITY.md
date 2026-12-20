@@ -1,18 +1,19 @@
-# Güvenlik ve gizlilik
+# Security and privacy
 
-## Paylaşılan dosyalar
+## Public snapshots
 
-- Depodaki HTML, herkese açık mağaza kayıtları ve günlük ölçümlerle hazırlanır. Veritabanı, cihaz yolları, kullanıcı notları, favoriler ve yerel günlükler paylaşılmaz.
-- Not ve favoriler tarayıcının yerel depolama alanında tutulur. Tarayıcı verileri şifreli bir kasa işlevi görmez. Notlara hassas bilgi yazma.
-- CSV dışa aktarımı seçili oyunları ve koleksiyon adlarını içerir. Kişisel notlar eklenmez. Paylaşmadan önce dosyayı incele.
-- Oyun görselleri Apple ve Google'ın sunucularından yüklenir. Harici araştırma bağlantılarını açtığında ilgili site arama terimlerini alabilir.
+The website and release contain public store metadata and daily measurements. They exclude local databases, device paths, private notes, favorites and scan logs.
 
-## Yerel tarayıcı
+Your browser stores notes, collections, favorites and theme preferences locally. Clearing browser data or moving a downloaded file may make them unavailable. Avoid storing sensitive information in notes. CSV exports include collection names but omit personal notes. Review exports before sharing them.
 
-Python betiği yalnızca tanımlı HTTPS mağaza ve görsel adreslerini kullanır. Yönlendirmeler de denetlenir. İndirilen yanıtlar ve görüntü boyutları sınırlıdır. Üretilen HTML'de veriler JSON olarak kodlanır. İçerik güvenlik politikası çalıştırılacak betiği özet değeriyle sınırlar.
+Images load from Apple and Google servers. External links take you to the respective store or research website.
 
-Uygulamayı normal bir kullanıcı hesabında çalıştır. Python ve bağımlılıkları güncel tut. Kendi çıktılarını yayımlarken `--share` kullan ve dosyayı incele. Yerel veri klasörleri, günlükler, CSV dosyaları, ortam dosyaları ve çalıştırılabilir paketler Git takibinin dışındadır.
+## Running the scanner
 
-## Bildirim
+The scanner restricts requests and redirects to approved HTTPS hosts and limits response sizes and image dimensions. The dashboard embeds data as JSON and uses a content security policy to restrict executable scripts.
 
-Güvenlik sorunu bildirirken erişim anahtarı, kişisel veri, veritabanı veya tam günlük paylaşma. GitHub'da özel güvenlik bildirimi seçeneği açıksa onu kullan. Hassas ayrıntıları herkese açık bir issue içinde yayımlama.
+Run the scanner as a regular user and keep Python and its dependencies updated. For a shareable export, use `python src/daily.py --publish --share` after a scan. Inspect the file before publishing. Keep local databases, logs, CSV files, environment files and executables out of version control.
+
+## Reporting a security issue
+
+Use GitHub private vulnerability reporting when available. Do not post sensitive details, credentials, personal data, databases or full logs in public issues.

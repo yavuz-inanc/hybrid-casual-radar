@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="tr" data-theme="dark"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="RADAR_POLICY_HERE"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hybrid Casual Radar</title>
+<html lang="en" data-theme="dark"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="RADAR_POLICY_HERE"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Hybrid Casual Radar</title>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#172540;font:14px "Segoe UI",Arial,sans-serif}button,select,input,a{font:inherit;color:inherit}button,a,select{cursor:pointer}button,a.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:none;border:0;font-weight:600;text-decoration:none;padding:0}button:hover,a:hover{filter:brightness(.91);color:#087c67}button:disabled{opacity:.65;cursor:wait}svg{width:18px;height:18px;flex-shrink:0;vertical-align:middle;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.wrap{width:min(1360px,92%);margin:auto}header{background:#142340;color:#fff}.nav,.line,.game,.filters,.foot,.title,.tabs,.badges{display:flex;align-items:center;gap:12px}.nav{height:74px;gap:34px}.logo{font-size:20px;font-weight:700;letter-spacing:-.6px;display:flex;align-items:center;gap:10px}.logo b{color:#5fe4c2}.logo svg{color:#5fe4c2;width:36px;height:36px}.tabs{height:100%;gap:25px}.tabs button{height:100%;color:#b5c3db;border-bottom:3px solid transparent;padding-top:3px}.tabs .on{color:#fff;border-color:#5fe4c2}.push{margin-left:auto}.schedule{color:#c0cede;font-size:13px}.schedule svg{color:#5fe4c2;margin-right:6px}.title{padding:33px 0 24px;justify-content:space-between;flex-wrap:wrap}h1,h2,h3,p{margin:0}h1{font-size:30px;letter-spacing:-1px}p{line-height:1.55;color:#596981}#status{margin-top:7px;font-size:13px;color:#556780;font-weight:400;text-align:left}.dot{width:8px;height:8px;background:#16ab87;border-radius:50%;display:inline-block;box-shadow:0 0 0 3px #dcf6ee}.warn{background:#e59221;box-shadow:0 0 0 3px #ffedd3}.btn{padding:11px 17px;border-radius:9px;background:white;border:1px solid #dbe1eb;min-height:42px}.primary,a.primary{background:#126654;color:white;border-color:#126654}.primary:hover,a.primary:hover{color:white}.filters{flex-wrap:wrap;gap:10px}input,select,.search{min-height:42px;outline-color:#12977d;border:1px solid #dbe1eb;border-radius:9px;background:white;padding:0 12px;font-size:14px}.search{display:flex;align-items:center;flex:1;min-width:215px;gap:9px;color:#71819c}.search input{border:0;padding:0;min-height:40px;color:#152440;width:100%;outline:none}.search:focus-within{border-color:#12977d}select{padding-right:8px}.line{margin:23px 0 15px;flex-wrap:wrap}.line strong{font-size:16px}.line select{border:0;background:transparent;min-height:26px;font-weight:600;color:#536481}.hint{font-size:13px;color:#62738c;font-weight:400}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,310px),1fr));gap:16px;align-items:stretch;padding-bottom:44px}article,dialog{background:#fff;border:1px solid #e0e6ee;box-shadow:0 3px 6px #15396004;border-radius:16px}article{padding:19px;cursor:pointer;transition:box-shadow .15s,border-color .15s;display:flex;flex-direction:column}article:hover{box-shadow:0 5px 17px #29456e11;border-color:#a2c4c2}.game{align-items:flex-start}.pic{width:65px;height:65px;border-radius:15px;flex:none;background:linear-gradient(145deg,#e0ecff,#def6f0);display:grid;place-items:center;overflow:hidden;color:#138570;font-size:26px;font-weight:700}.pic img{width:100%;height:100%;object-fit:cover;grid-area:1/1}.pic span{grid-area:1/1}.text{min-width:0;flex:1;align-self:center}.game h3{font-size:16px;font-weight:650;line-height:1.3;letter-spacing:-.25px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere}.game p{font-size:13px;margin-top:4px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.fav{color:#98a5b9;padding:4px;margin:-4px -4px 0 0}.fav svg{width:21px;height:21px}.marked svg{fill:#ffc749;stroke:#d08b05}.badges{margin:19px 0 16px;gap:6px;flex-wrap:wrap}.tag,.score{border-radius:6px;font-size:12px;font-weight:600;background:#edf1f8;color:#465d82;padding:4px 8px}.foot{border-top:1px solid #edf0f5;margin-top:auto;padding-top:13px;font-size:12px;color:#64738a;gap:9px}.platform{color:#42536c;display:flex;align-items:center;gap:5px;font-weight:600}.platform svg{width:15px;height:15px}.score{margin-left:auto;display:flex;align-items:center;gap:5px;color:#4059ac;background:#ebefff}.high{color:#087760;background:#dcf7ed}.score svg{width:14px;height:14px}.empty{grid-column:1/-1;text-align:center;padding:55px 10px}dialog{color:inherit;width:min(630px,94%);padding:25px;max-height:90vh}dialog::backdrop{background:#0f203b80;backdrop-filter:blur(3px)}.close{display:flex;margin-left:auto;padding:5px;background:#f0f3f9;border-radius:50%;float:right}.modal{padding-right:36px}.block{margin:17px 0;line-height:1.6}h2{font-size:22px;letter-spacing:-.6px;margin-bottom:14px}.shots{display:flex;overflow:auto;gap:10px;margin-top:16px}.shots img{height:220px;max-width:100%;object-fit:contain;border-radius:10px}.entry{border-top:1px solid #e2e7ef;padding:12px 0;line-height:1.65}details{margin-top:10px;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:600;margin-bottom:10px}#reset{color:#126654;font-size:13px}#error{background:#fff2dc;color:#873b1a;padding:10px;margin-top:12px;border-radius:8px}small{font-size:12px;color:#65748b}.spin svg{animation:rot 1.5s linear infinite}@keyframes rot{to{transform:rotate(360deg)}}@media(max-width:960px){.schedule{display:none}.nav{justify-content:space-between;gap:14px}.filters select{flex:auto}.tabs{gap:14px}}@media(max-width:620px){.nav{flex-direction:column;height:103px;padding-top:12px;gap:3px}.tabs{gap:24px}.tabs button{font-size:13px}.title{padding-top:20px}h1{font-size:26px}.filters select{width:45%;font-size:13px}.search{min-width:100%}.line{gap:6px}.line .hint{order:4;width:100%;justify-content:start}.line select{padding:0;font-size:13px}.grid{gap:11px}.line strong{font-size:14px}dialog{padding:17px}}
 /* Desktop palette */
@@ -174,21 +174,21 @@ dialog{padding:17px;width:95vw}.modal.game{flex-wrap:wrap;margin-right:0}.modal 
 }
 
 </style></head>
-<body><header><div class="wrap nav"><div class="logo"><svg viewBox="0 0 36 36" style="stroke-width:2.6"><path d="M30 11a14 14 0 1 1-12-7M25 15a8 8 0 1 1-9-5M18 18 30 5"/><circle cx="18" cy="18" r="2" fill="white" stroke="white"/></svg><span>Hybrid Casual <b>Radar</b></span></div><nav class="tabs"><button class="on" id="all">Keşfet</button><button id="rise"><svg viewBox="0 0 24 24"><path d="m3 18 7-7 4 4 7-10m-6 0h6v6"/></svg>Yükselenler</button><button id="stars">Favoriler</button><button id="historyBtn">Taramalar</button></nav><span class="push schedule" id="schedule">HTML arşivi</span><button id="theme" title="Tema"></button></div></header>
-<div class="labnav"><div class="wrap"><button id="hits"><svg viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-13h-8z"/></svg>Hit adayları</button><button id="market"><svg viewBox="0 0 24 24"><path d="M4 19V9m6 10V4m6 15v-6m5 6H2"/></svg>Pazar doygunluğu</button><button id="soft"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>Soft launch</button><button id="boards"><svg viewBox="0 0 24 24"><path d="M3 5h6l2 3h10v12H3z"/></svg>Koleksiyonlar</button></div></div><main class="wrap"><div id="error" hidden></div><div class="title"><div><h1 id="heading">Oyun keşfi</h1><button id="status">Tarama bilgisi alınıyor…</button></div><div class="line" style="margin:0"><button class="btn" id="csv">CSV indir</button><button class="btn primary" id="scan">Dosyayı yenile</button></div></div>
-<section id="labHead" hidden></section><div id="trendControls"><div class="switches"><button class="on" id="kindPlay">Android · İndirmeler</button><button id="kindApple">iOS · Değerlendirmeler</button></div><span id="coverage"></span></div><div class="filters"><label class="search" id="search"><input id="q" type="search" placeholder="Oyun veya yayıncı ara" aria-label="Oyun veya yayıncı ara"></label>
-<select id="period" aria-label="Çıkış tarihi"><option value="7">Son 7 gün</option><option value="1">Bugün çıkanlar</option><option value="3">Son 3 gün</option><option value="30">Son 30 gün</option><option value="0">Son gün bulunanlar</option></select>
-<select id="store" aria-label="Platform"><option value="">Tüm platformlar</option><option>Android</option><option>iOS</option></select>
-<select id="tag" aria-label="Mekanik"><option value="">Tüm mekanikler</option></select>
-<select id="min" aria-label="Uygunluk"><option value="50">Adaylar · 50+</option><option value="70">Güçlü adaylar · 70+</option><option value="0">Tüm kayıtlar</option></select><select id="ranking" aria-label="Artış sıralaması"><option value="d1">Günlük artış</option><option value="d7">7 günlük artış</option><option id="totalOpt" value="total">En çok indirilen</option></select></div><div id="overview"><span id="dataNote"></span><span id="baseline"></span></div>
-<div id="resultLine" class="line"><strong id="count"></strong><button id="why" class="hint">Puan nasıl hesaplanıyor?</button><button id="reset">Sıfırla</button><label class="push" id="positive"><input type="checkbox" id="onlyUp">Sadece artanlar</label><select class="push" id="order" aria-label="Sıralama"><option value="date">En yeni çıkışlar</option><option value="score">En yüksek puan</option><option value="found">Son keşfedilenler</option></select></div><div id="grid" class="grid"></div></main>
-<dialog id="dialog"><button class="close" aria-label="Kapat" id="close"></button><section id="more"></section></dialog>
-<dialog id="sheet"><button id="dismiss" class="close" aria-label="Geri dön">✕</button><div id="sheetBody"></div></dialog><dialog id="viewer" aria-label="Görsel galerisi">
-<div class="viewbar"><b id="viewerTitle"></b><span id="counter"></span><button id="savePic" class="push">PNG kaydet</button><button id="exitViewer" title="Kapat (Esc)" aria-label="Galeriyi kapat" autofocus></button></div>
+<body><header><div class="wrap nav"><div class="logo"><svg viewBox="0 0 36 36" style="stroke-width:2.6"><path d="M30 11a14 14 0 1 1-12-7M25 15a8 8 0 1 1-9-5M18 18 30 5"/><circle cx="18" cy="18" r="2" fill="white" stroke="white"/></svg><span>Hybrid Casual <b>Radar</b></span></div><nav class="tabs"><button class="on" id="all">Discover</button><button id="rise"><svg viewBox="0 0 24 24"><path d="m3 18 7-7 4 4 7-10m-6 0h6v6"/></svg>Trending</button><button id="stars">Favorites</button><button id="historyBtn">Scans</button></nav><span class="push schedule" id="schedule">HTML snapshot</span><button id="theme" title="Theme"></button></div></header>
+<div class="labnav"><div class="wrap"><button id="hits"><svg viewBox="0 0 24 24"><path d="m13 2-9 12h7l-1 8 10-13h-8z"/></svg>Potential hits</button><button id="market"><svg viewBox="0 0 24 24"><path d="M4 19V9m6 10V4m6 15v-6m5 6H2"/></svg>Market saturation</button><button id="soft"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>Soft launch</button><button id="boards"><svg viewBox="0 0 24 24"><path d="M3 5h6l2 3h10v12H3z"/></svg>Collections</button></div></div><main class="wrap"><div id="error" hidden></div><div class="title"><div><h1 id="heading">Discover games</h1><button id="status">Loading scan details…</button></div><div class="line" style="margin:0"><button class="btn" id="csv">Export CSV</button><button class="btn primary" id="scan">Reload file</button></div></div>
+<section id="labHead" hidden></section><div id="trendControls"><div class="switches"><button class="on" id="kindPlay">Android · Downloads</button><button id="kindApple">iOS · Ratings</button></div><span id="coverage"></span></div><div class="filters"><label class="search" id="search"><input id="q" type="search" placeholder="Search games or publishers" aria-label="Search games or publishers"></label>
+<select id="period" aria-label="Release date"><option value="7">Last 7 days</option><option value="1">Released today</option><option value="3">Last 3 days</option><option value="30">Last 30 days</option><option value="0">Latest discoveries</option></select>
+<select id="store" aria-label="Platform"><option value="">All platforms</option><option>Android</option><option>iOS</option></select>
+<select id="tag" aria-label="Mechanic"><option value="">All mechanics</option></select>
+<select id="min" aria-label="Genre fit"><option value="50">Candidates · 50+</option><option value="70">Strong candidates · 70+</option><option value="0">All games</option></select><select id="ranking" aria-label="Growth ranking"><option value="d1">Daily growth</option><option value="d7">7-day growth</option><option id="totalOpt" value="total">Most downloads</option></select></div><div id="overview"><span id="dataNote"></span><span id="baseline"></span></div>
+<div id="resultLine" class="line"><strong id="count"></strong><button id="why" class="hint">How is the score calculated?</button><button id="reset">Reset</button><label class="push" id="positive"><input type="checkbox" id="onlyUp">Growing only</label><select class="push" id="order" aria-label="Sort by"><option value="date">Newest releases</option><option value="score">Highest score</option><option value="found">Recently discovered</option></select></div><div id="grid" class="grid"></div></main>
+<dialog id="dialog"><button class="close" aria-label="Close" id="close"></button><section id="more"></section></dialog>
+<dialog id="sheet"><button id="dismiss" class="close" aria-label="Go back">✕</button><div id="sheetBody"></div></dialog><dialog id="viewer" aria-label="Screenshot gallery">
+<div class="viewbar"><b id="viewerTitle"></b><span id="counter"></span><button id="savePic" class="push">Save PNG</button><button id="exitViewer" title="Close (Esc)" aria-label="Close gallery" autofocus></button></div>
 <div id="stage"><img id="large" alt="" draggable="false"><span role="status" id="notice"></span></div>
-<div class="viewbar"><small>Tıklayarak kapat</small><button class="push" id="less" title="Uzaklaştır" aria-label="Uzaklaştır"></button><span id="zoomLabel"></span><button id="moreZoom" title="Yakınlaştır" aria-label="Yakınlaştır"></button><button id="fit">Sığdır</button><small class="push">Esc &nbsp; Kapat</small></div>
-<button id="previous" class="prev" title="Önceki görsel (←)" aria-label="Önceki görsel"></button>
-<button id="next" class="next" title="Sonraki görsel (→)" aria-label="Sonraki görsel"></button>
+<div class="viewbar"><small>Click to close</small><button class="push" id="less" title="Zoom out" aria-label="Zoom out"></button><span id="zoomLabel"></span><button id="moreZoom" title="Zoom in" aria-label="Zoom in"></button><button id="fit">Fit</button><small class="push">Esc &nbsp; Close</small></div>
+<button id="previous" class="prev" title="Previous screenshot (←)" aria-label="Previous screenshot"></button>
+<button id="next" class="next" title="Next screenshot (→)" aria-label="Next screenshot"></button>
 </dialog>
 <script type="application/json" id="radarData">RADAR_SNAPSHOT_HERE</script>
 <script>
@@ -210,6 +210,13 @@ let saved={items:{},folders:[],theme:'dark'},durable=true;
 try{
  const prior=localStorage.getItem(prefsNamespace);
  if(prior)saved=JSON.parse(prior);
+ // Preserve membership in folders that shipped with the original dashboard.
+ const oldDefaults=['Prototipler','Mekanikler','Arayüz','Bölüm tasarımı','Rakipler','İncelenecekler'];
+ const rename=names=>[...new Set(names.map(name=>archive.folders[oldDefaults.indexOf(name)]??name))];
+ if(prior){
+  saved.folders=rename(saved.folders);
+  for(const item of Object.values(saved.items))if(Array.isArray(item.boards))item.boards=rename(item.boards);
+ }
  if(!saved.items||!Array.isArray(saved.folders))throw Error('Format');
  localStorage.setItem(prefsNamespace,JSON.stringify(saved));
 }catch{
@@ -224,7 +231,7 @@ function commit(change){
 }
 function updateItem(id,fields){
  const g=archive.games.find(x=>x.id===id)||saved.items[id]?.game;
- if(!g)throw Error('Oyun bulunamadı');
+ if(!g)throw Error('Game not found');
  commit(next=>{
   const item={game:g,star:0,note:'',boards:[],...next.items[id],...fields};
   item.game=g;
@@ -266,7 +273,7 @@ function relatedGames(key){
  const matches=[];
  for(const g of pool){
   if(g.id===key||g.name.toLowerCase()===src.name.toLowerCase()||(g.bundle||g.id.slice(1))===(src.bundle||key.slice(1)))continue;
-  const shared=src.tags.filter(t=>t!=='Diğer'&&g.tags.includes(t));
+  const shared=src.tags.filter(t=>t!=='Other'&&g.tags.includes(t));
   let text=0;
   for(const [w,f] of vectors.get(key))text+=f*(vectors.get(g.id).get(w)||0);
   if(!shared.length&&text<.15)continue;
@@ -298,7 +305,7 @@ const browserAPI={
     if(blob){downloadFile(blob,'Radar-'+g.name.replace(/[^\p{L}\p{N} -]/gu,'').slice(0,60)+'-'+(n+1)+'.png');return true}
    }catch{}
   }
-  if(current?.id===id&&index===n)$('notice').innerHTML='<a href="'+esc(large.src)+'" target="_blank" rel="noopener noreferrer">Görseli yeni sekmede aç → Farklı kaydet</a>';
+  if(current?.id===id&&index===n)$('notice').innerHTML='<a href="'+esc(large.src)+'" target="_blank" rel="noopener noreferrer">Open image in a new tab → Save as</a>';
   return false;
  }
 };
@@ -306,9 +313,9 @@ const browserAPI={
 
 
 const $=id=>document.getElementById(id),paths={star:'M12 2 15 8.6 22 9.5 17 14.5 18.3 22 12 18.5 5.7 22 7 14.5 2 9.5 9 8.6 Z',refresh:'M20 10a8 8 0 1 0-1 6 M20 4v6h-6',x:'M6 6l12 12M18 6 6 18',search:'M17 10a7 7 0 1 1-14 0 7 7 0 0 1 14 0 M15 15l6 6',down:'M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4',clock:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 7v5l3 2',info:'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M12 11v5M12 8v.1',score:'M3 18v-4m6 4V9m6 9V6m6 12V3',phone:'M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2M11 19h2',go:'M6 18 18 6M7 6h11v11'};
-const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[k]+'"/></svg>',esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;"),dt=s=>new Date(s.length==10?s+'T12:00:00':s).toLocaleDateString('tr-TR',{day:'numeric',month:'short',year:'numeric'}),stamp=s=>dt(s)+(s.length>10?' · '+esc(s.slice(11,16)):'');
+const icon=k=>'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="'+paths[k]+'"/></svg>',esc=x=>String(x??'').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;').replaceAll("'","&#39;"),dt=s=>new Date(s.length==10?s+'T12:00:00':s).toLocaleDateString('en-US',{day:'numeric',month:'short',year:'numeric'}),stamp=s=>dt(s)+(s.length>10?' · '+esc(s.slice(11,16)):'');
 const live=typeof location!=='undefined' && location.protocol==='https:';
-if(live)$('schedule').textContent='Her gün 09.00 TSİ';
+if(live)$('schedule').textContent='Daily at 09:00 TRT';
 for(let [id,k] of Object.entries({search:'search',scan:'refresh',csv:'down',schedule:'clock',why:'info',close:'x',stars:'star'}))$(id).insertAdjacentHTML('afterbegin',icon(k));
 let data={games:[],scans:[]},list=[],fav=false,prev='',waiting=false;
 function modal(s){$('more').innerHTML=s;$('dialog').showModal();$('dialog').scrollTop=0}
@@ -329,11 +336,11 @@ detailDialog.onclick=e=>{
 };
 function img(g){return '<div class="pic"><span>'+esc(g.name[0])+'</span>'+(g.icon?'<img loading="lazy" src="'+esc(g.icon)+'" alt="">':'')+'</div>'}
 function game(g){return img(g)+'<div class="text"><h3 title="'+esc(g.name)+'">'+esc(g.name)+'</h3><p title="'+esc(g.pub)+'">'+esc(g.pub)+'</p></div>'}
-const fmt=n=>!Number.isFinite(n)?'—':n.toLocaleString('tr-TR');
+const fmt=n=>!Number.isFinite(n)?'—':n.toLocaleString('en-US');
 const delta=n=>n==null?'—':(n>0?'+':'')+fmt(n);
 const tone=n=>n>0?'gain':n<0?'loss':'';
 const isPlay=g=>g.store==='Android';
-function metricName(g){return isPlay(g)?'Tahmini indirme':'Değerlendirme · '+esc(g.stats.region)}
+function metricName(g){return isPlay(g)?'Est. downloads':'Ratings · '+esc(g.stats.region)}
 function valueText(g){
  const m=g.stats;
  if(m.total!==null)return fmt(m.total);
@@ -342,8 +349,8 @@ function valueText(g){
 }
 function counter(g){
  let m=g.stats,ios=!isPlay(g);
- const label=ios?'Değerlendirme':m.total===null&&m.tier!==null?'İndirme eşiği':'Tahmini indirme';
- return '<div class="counterLine" title="'+(ios?'Apple indirme sayısı sunmuyor. Değerlendirme sayısı':'Google Play sayacı, tahmini')+(m.at?' · '+stamp(m.at):'')+'"><span>'+label+' <b>'+valueText(g)+'</b></span><span class="'+tone(m.d1)+'">Günlük <b>'+delta(m.d1)+'</b></span></div>';
+ const label=ios?'Ratings':m.total===null&&m.tier!==null?'Install tier':'Est. downloads';
+ return '<div class="counterLine" title="'+(ios?'Apple does not publish downloads. Rating count':'Estimated from Google Play')+(m.at?' · '+stamp(m.at):'')+'"><span>'+label+' <b>'+valueText(g)+'</b></span><span class="'+tone(m.d1)+'">Daily <b>'+delta(m.d1)+'</b></span></div>';
 }
 function chart(g){
  const pts=g.stats.series.filter(p=>p[1]!=null);
@@ -352,7 +359,7 @@ function chart(g){
  const vals=pts.map(p=>p[1]),minV=Math.min(...vals),maxV=Math.max(...vals);
  const x=i=>12+576*(days[i]-minD)/(maxD-minD);
  const y=i=>maxV===minV?43:76-65*(vals[i]-minV)/(maxV-minV);
- let svg='<svg viewBox="0 0 600 88" class="trendChart" role="img" aria-label="Günlük ölçümlerin grafiği"><path d="M12 11H588 M12 43H588 M12 76H588" stroke="var(--edge)" stroke-width="1"/>';
+ let svg='<svg viewBox="0 0 600 88" class="trendChart" role="img" aria-label="Daily measurements chart"><path d="M12 11H588 M12 43H588 M12 76H588" stroke="var(--edge)" stroke-width="1"/>';
  for(let i=0;i<pts.length;i++){
   if(i>0&&days[i]-days[i-1]===1)svg+='<path d="M'+x(i-1)+' '+y(i-1)+' L'+x(i)+' '+y(i)+'" stroke-width="2.5"/>';
   svg+='<circle r="3.2" fill="currentColor" cx="'+x(i)+'" cy="'+y(i)+'"><title>'+dt(pts[i][0])+' · '+fmt(vals[i])+'</title></circle>';
@@ -361,17 +368,17 @@ function chart(g){
 }
 function detailMetrics(g){
  const m=g.stats;
- const desc=isPlay(g)?'Google Play sayacından tahmin'+(m.tier!==null?' · Mağaza eşiği '+fmt(m.tier)+'+':''):'App Store indirme sayısını paylaşmıyor. Değerlendirmeler '+esc(m.region||g.market)+' mağazasına ait.';
- const label=isPlay(g)&&m.total==null&&m.tier!=null?'İndirme eşiği':isPlay(g)?'Tahmini indirme':'Değerlendirme';
+ const desc=isPlay(g)?'Estimated from the Google Play counter'+(m.tier!==null?' · Store tier '+fmt(m.tier)+'+':''):'Apple does not publish downloads. Ratings are from the '+esc(m.region||g.market)+' storefront.';
+ const label=isPlay(g)&&m.total==null&&m.tier!=null?'Install tier':isPlay(g)?'Est. downloads':'Ratings';
  const rows=m.series.slice().reverse().map(([d,n])=>'<div class="reading"><span>'+dt(d)+'</span><b>'+fmt(n)+'</b></div>').join('');
- return '<section class="metrics"><div class="metricCols"><div>'+label+'<b>'+valueText(g)+'</b></div><div>Günlük fark<b class="'+tone(m.d1)+'">'+delta(m.d1)+'</b></div><div>7 günlük fark<b class="'+tone(m.d7)+'">'+delta(m.d7)+'</b></div></div><small>'+desc+'</small><small>'+(m.at?'Son ölçüm '+stamp(m.at):'Ölçüm bekleniyor')+(m.d1===null?' · Günlük fark için bugün ve dün ölçüm gerekli.':'')+'</small>'+(rows?'<details><summary>Ölçüm geçmişi · '+m.series.length+' gün</summary>'+chart(g)+'<div class="readings">'+rows+'</div></details>':'')+'</section>';
+ return '<section class="metrics"><div class="metricCols"><div>'+label+'<b>'+valueText(g)+'</b></div><div>Daily change<b class="'+tone(m.d1)+'">'+delta(m.d1)+'</b></div><div>7-day change<b class="'+tone(m.d7)+'">'+delta(m.d7)+'</b></div></div><small>'+desc+'</small><small>'+(m.at?'Last measured '+stamp(m.at):'Awaiting data')+(m.d1===null?' · Daily change requires measurements for today and yesterday.':'')+'</small>'+(rows?'<details><summary>History · '+m.series.length+(m.series.length===1?' day':' days')+'</summary>'+chart(g)+'<div class="readings">'+rows+'</div></details>':'')+'</section>';
 }
 let trends=false;
 function showTrends(){
  clearLab();
  trends=true;fav=false;
  $('stars').classList.remove('on');$('all').classList.remove('on');$('rise').classList.add('on');
- $('heading').textContent='Yükselenler';
+ $('heading').textContent='Trending';
  document.body.classList.add('trending');
  reset();
 }
@@ -379,7 +386,7 @@ function renderTrends(){
  const android=$('kindPlay').classList.contains('on');
  const key=$('ranking').value;
  const scope=android?'Android':'iOS';
- const unit=android?'Tahmini indirme':'Değerlendirme';
+ const unit=android?'Est. downloads':'Ratings';
  const q=$('q').value.trim().toLowerCase(),tag=$('tag').value;
  const src=data.games.filter(g=>g.store===scope&&(!tag||g.tags.includes(tag))&&g.score>=+$('min').value&&(!q||[g.name,g.pub,...g.tags].join(' ').toLowerCase().includes(q)));
  const compare=key==='d7'?'d7':'d1';
@@ -390,21 +397,21 @@ function renderTrends(){
  list=showOnly?rising:src;
  const num=(g,k)=>g.stats[k]??-Infinity;
  list.sort((a,b)=>num(b,key)-num(a,key)||num(b,'total')-num(a,'total')||b.released.localeCompare(a.released)||a.name.localeCompare(b.name));
- const period=compare==='d7'?'7 günlük':'günlük';
- $('count').textContent=list.length+' kayıt';
+ const period=compare==='d7'?'7-day':'daily';
+ $('count').textContent=list.length+(list.length===1?' game':' games');
  $('csv').disabled=!list.length;
- $('totalOpt').textContent=android?'En çok indirilen':'En çok değerlendirilen';
- $('dataNote').textContent=android?'Google Play’in ayrıntılı sayacına dayalı tahminler. + ile biten toplamlar yalnızca mağaza eşiğidir.':'Apple indirme sayısı sunmuyor. Her satırda belirtilen ülkenin App Store değerlendirme sayısı izlenir.';
- $('coverage').innerHTML='<b>'+measured.length+'</b> ölçülen <span>·</span> <b>'+measurable.length+'</b> karşılaştırılabilir <span>·</span> <b class="gain">'+(measurable.length?rising.length:'—')+'</b> yükselen';
+ $('totalOpt').textContent=android?'Most downloads':'Most ratings';
+ $('dataNote').textContent=android?'Estimates use the Google Play counter. A trailing + indicates the minimum install count shown by the store.':'Apple does not publish downloads. Each row tracks the number of ratings in the listed App Store region.';
+ $('coverage').innerHTML='<b>'+measured.length+'</b> measured <span>·</span> <b>'+measurable.length+'</b> comparable <span>·</span> <b class="gain">'+(measurable.length?rising.length:'—')+'</b> growing';
  $('baseline').hidden=!!measurable.length||!src.length;
- $('baseline').textContent=measured.length?'Henüz '+period+' karşılaştırma yok. '+(key==='total'?'':'Liste şimdilik toplama göre sıralı. ')+(compare==='d7'?'Bugünkü ve 7 gün önceki ölçümler gerekir.':'Bugünkü ve dünkü ölçümler gerekir.'):'İlk ölçüm bekleniyor. Güncel ölçümler bir sonraki taramayla gelir.';
- const labels=[['total',unit],['d1','Günlük'],['d7','7 günlük']];
+ $('baseline').textContent=measured.length?'No '+period+' comparison yet. '+(key==='total'?'':'Sorted by total for now. ')+(compare==='d7'?'Requires measurements for today and seven days ago.':'Requires measurements for today and yesterday.'):'Waiting for the first measurement. Check again after the next scan.';
+ const labels=[['total',unit],['d1','Daily'],['d7','7-day']];
  const sorters=labels.map(([v,t])=>'<button class="sortStat '+(key===v?'active':'')+'" data-sort="'+v+'">'+t+(key===v?' ↓':'')+'</button>').join('');
  const rows=list.map((g,i)=>{
   const m=g.stats;
-  return '<article class="trendRow" tabindex="0" role="button" aria-label="'+esc(g.name)+'" data-i="'+i+'"><div class="game">'+game(g)+'</div><div class="region">'+(android?esc(g.tags[0]):esc(m.region||g.market))+'</div><div class="numbers"><b>'+valueText(g)+'</b></div><div class="numbers '+tone(m.d1)+'">'+delta(m.d1)+'</div><div class="numbers '+tone(m.d7)+'">'+delta(m.d7)+'</div><div class="lastSeen" title="'+(m.at?stamp(m.at):'')+'">'+(m.at?dt(m.at):'Bekleniyor')+'</div><button class="fav '+(g.star?'marked':'')+'" aria-label="'+(g.star?'Favorilerden çıkar':'Favorilere ekle')+'">'+icon('star')+'</button></article>';
+  return '<article class="trendRow" tabindex="0" role="button" aria-label="'+esc(g.name)+'" data-i="'+i+'"><div class="game">'+game(g)+'</div><div class="region">'+(android?esc(g.tags[0]):esc(m.region||g.market))+'</div><div class="numbers"><b>'+valueText(g)+'</b></div><div class="numbers '+tone(m.d1)+'">'+delta(m.d1)+'</div><div class="numbers '+tone(m.d7)+'">'+delta(m.d7)+'</div><div class="lastSeen" title="'+(m.at?stamp(m.at):'')+'">'+(m.at?dt(m.at):'Pending')+'</div><button class="fav '+(g.star?'marked':'')+'" aria-label="'+(g.star?'Remove from favorites':'Add to favorites')+'">'+icon('star')+'</button></article>';
  }).join('');
- $('grid').innerHTML=rows?'<div class="trendHead"><span>Oyun / Yayıncı</span><span>'+(android?'Mekanik':'Ülke')+'</span>'+sorters+'<span>Ölçüm</span><span></span></div>'+rows+'<div class="footnote">— &nbsp; Veri veya karşılaştırma eksik. Günlük ve haftalık farklar bugünün son ölçümünü 1 ve 7 gün önceki ölçümlerle karşılaştırır.</div>':'<p class="empty">'+(showOnly?(measurable.length?'Bu dönemde artış gösteren kayıt yok.':'Artış için karşılaştırılabilir ölçüm bekleniyor.'):'Bu filtrelere uyan oyun bulunamadı.')+'</p>';
+ $('grid').innerHTML=rows?'<div class="trendHead"><span>Game / Publisher</span><span>'+(android?'Mechanic':'Country')+'</span>'+sorters+'<span>Measured</span><span></span></div>'+rows+'<div class="footnote">— &nbsp; Missing data or comparison. Daily and weekly changes use the latest reading today and the readings one and seven days earlier.</div>':'<p class="empty">'+(showOnly?(measurable.length?'No growth in this period.':'Waiting for comparable measurements.'):'No games match these filters.')+'</p>';
 }
 $('rise').onclick=showTrends;
 for (let id of ['kindPlay','kindApple']){
@@ -422,8 +429,8 @@ $('grid').addEventListener('click',e=>{
 
 
 let lab='',mode='a',geoFilter='',folder='',marketTag='',facet='',marketDays=28;
-const views={hits:'Hit adayları',market:'Pazar doygunluğu',soft:'Soft launch',boards:'Koleksiyonlar'};
-const geoNames={US:'ABD',CA:'Kanada',GB:'Birleşik Krallık',TR:'Türkiye',AU:'Avustralya',PH:'Filipinler'};
+const views={hits:'Potential hits',market:'Market saturation',soft:'Soft launch',boards:'Collections'};
+const geoNames={US:'United States',CA:'Canada',GB:'United Kingdom',TR:'Turkey',AU:'Australia',PH:'Philippines'};
 const recentAge=g=>(Date.parse(data.day)-Date.parse(g.released))/86400000;
 function clearLab(){
  lab='';document.body.classList.remove('lab');$('labHead').hidden=true;
@@ -444,7 +451,7 @@ function button(k,v,text,active,n){
  return '<button class="pill '+(active?'chosen':'')+'" data-f="'+k+'" data-v="'+esc(v)+'">'+esc(text)+(n!=null?'<b>'+n+'</b>':'')+'</button>'
 }
 const group=items=>'<div class="labGroup">'+items+'</div>';
-const platform=()=>group(button('mode','a','Android · İndirmeler',mode==='a')+button('mode','i','iOS · Değerlendirmeler',mode==='i'));
+const platform=()=>group(button('mode','a','Android · Downloads',mode==='a')+button('mode','i','iOS · Ratings',mode==='i'));
 function info(text){return '<p class="labInfo">'+text+'</p>'}
 function pct(x){return Math.round(x*100)+'%'}
 function hit(g){
@@ -461,25 +468,25 @@ function hit(g){
  return {score:start+age+gain+change+sustained,perDay,start,age,gain,change,sustained,velocity:a.d1}
 }
 function hitLabel(h){
- if(h.score==null)return 'Ölçüm bekliyor';
- if(h.velocity<=0)return 'Artış yok';
- return h.score>=70?'Güçlü aday':h.score>=45?'İzlemeye değer':'Erken sinyal'
+ if(h.score==null)return 'Awaiting data';
+ if(h.velocity<=0)return 'No growth';
+ return h.score>=70?'Strong candidate':h.score>=45?'Worth watching':'Early signal'
 }
 function hitSummary(g){
  const h=hit(g);
- return '<div class="forecast"><div><small>Hit potansiyeli</small><strong>'+ (h.score==null?'—':h.score+' / 100')+'</strong></div><div><small>Günlük fark</small><strong class="'+tone(h.velocity)+'">'+delta(h.velocity)+'</strong></div><div><small>Toplam</small><strong>'+valueText(g)+'</strong></div></div><div class="insight">'+esc(hitLabel(h))+' · '+(recentAge(g)+1)+'. gün</div>'
+ return '<div class="forecast"><div><small>Hit potential</small><strong>'+ (h.score==null?'—':h.score+' / 100')+'</strong></div><div><small>Daily change</small><strong class="'+tone(h.velocity)+'">'+delta(h.velocity)+'</strong></div><div><small>Total</small><strong>'+valueText(g)+'</strong></div></div><div class="insight">'+esc(hitLabel(h))+' · Day '+(recentAge(g)+1)+'</div>'
 }
 function flagCells(p){
  return '<div class="territories">'+Object.keys(geoNames).map(cc=>'<span title="'+geoNames[cc]+'" class="'+(p?.added.includes(cc)?'newCC':p?.seen.includes(cc)?'liveCC':p?.missing.includes(cc)?'absentCC':'')+'">'+cc+'</span>').join('')+'</div>'
 }
 function geoText(p){
- if(!p)return 'Henüz kontrol edilmedi';
- return (p.expanded?'Yaygınlaştı':p.status)+(p.added.length?' · +'+p.added.join(', '):'')+(p.lost.length?' · −'+p.lost.join(', '):'')+' · '+dt(p.stamp)+(p.fresh?'':' · Eski ölçüm')
+ if(!p)return 'Not checked yet';
+ return (p.expanded?'Expanded':p.status)+(p.added.length?' · +'+p.added.join(', '):'')+(p.lost.length?' · −'+p.lost.join(', '):'')+' · '+dt(p.stamp)+(p.fresh?'':' · Older reading')
 }
 function softDetails(p){
- if(!p)return info('Henüz kontrol edilmedi. Günlük tarama adaylara ve favorilere öncelik verir.');
- return flagCells(p)+info(esc(geoText(p)))+info('Görünen ülkeler · '+(p.seen.map(x=>geoNames[x]).join(', ')||'—'))+info('Listede görünmeyenler · '+(p.missing.map(x=>geoNames[x]).join(', ')||'—'))+
- (p.since?info('İlk sınırlı görünüm · '+dt(p.since)):'')+(p.prior?info('Karşılaştırma · '+dt(p.prior)):'')+
+ if(!p)return info('No checks yet. Daily scans prioritize candidates.');
+ return flagCells(p)+info(esc(geoText(p)))+info('Visible in · '+(p.seen.map(x=>geoNames[x]).join(', ')||'—'))+info('Not listed in · '+(p.missing.map(x=>geoNames[x]).join(', ')||'—'))+
+ (p.since?info('First limited rollout · '+dt(p.since)):'')+(p.prior?info('Comparison · '+dt(p.prior)):'')+
  '<div class="readings">'+p.timeline.map(([d,yes,n])=>'<div class="reading">'+dt(d)+'<b>'+yes.length+' / '+n+' · '+esc(yes.join(' '))+'</b></div>').join('')+'</div>';
 }
 function baseFilter(g){
@@ -490,13 +497,13 @@ function marketSummary(src){
  const weeks=marketDays/2;
  const recent=src.filter(g=>recentAge(g)<weeks);
  const prev=src.filter(g=>recentAge(g)>=weeks&&recentAge(g)<marketDays);
- let names=[...new Set([...recent,...prev].flatMap(g=>g.tags))].filter(k=>k!=='Diğer');
+ let names=[...new Set([...recent,...prev].flatMap(g=>g.tags))].filter(k=>k!=='Other');
  return names.map(tag=>{
   const now=recent.filter(g=>g.tags.includes(tag)),before=prev.filter(g=>g.tags.includes(tag)).length;
   const measurable=now.filter(g=>g.stats.d1!=null),up=measurable.filter(g=>g.stats.d1>0);
   const n=now.length,share=n/Math.max(1,recent.length);
-  const density=recent.length<10?'Az veri':share>=.2?'Yüksek':share>=.08?'Orta':'Düşük';
-  const signal=measurable.length<3||recent.length<10?'Az veri':up.length/measurable.length>=.5&&density!=='Yüksek'?'İncele':up.length?'Hareket var':'Artış yok';
+  const density=recent.length<10?'Limited data':share>=.2?'High':share>=.08?'Medium':'Low';
+  const signal=measurable.length<3||recent.length<10?'Limited data':up.length/measurable.length>=.5&&density!=='High'?'Explore':up.length?'Growing':'No growth';
   return {tag,now,before,n,share,density,signal,up:up.length,observed:measurable.length}
  }).sort((a,b)=>b.n-a.n||b.before-a.before)
 }
@@ -507,52 +514,52 @@ function renderLab(){
  else if($('store').value)src=src.filter(g=>g.store===$('store').value);
  if(lab!=='boards')src=src.filter(g=>recentAge(g)<30);
  if(lab==='hits'){
-  top=platform()+group(button('facet','','Tümü',!facet)+button('facet','up','Artış gösteren',facet==='up')+button('facet','strong','Güçlü adaylar',facet==='strong'));
-  note='Son 30 gün · Oyun yaşı, çıkıştan bu yana günlük ortalama, günlük fark, oransal büyüme ve haftalık tempo. Puan başarı olasılığı değildir. '+(mode==='a'?'Tahmini indirme verisi.':'Yalnızca değerlendirme verisi.');
+  top=platform()+group(button('facet','','All',!facet)+button('facet','up','Growing',facet==='up')+button('facet','strong','Strong candidates',facet==='strong'));
+  note='Last 30 days · Ranked by age, daily average since release, daily change, relative growth and weekly momentum. The score does not predict success. '+(mode==='a'?'Estimated downloads.':'Ratings only.');
   src=src.filter(g=>!facet||g.stats.d1>0&&(facet==='up'||hit(g).score>=70));
   src.sort((a,b)=>(hit(b).score??-1)-(hit(a).score??-1)||(hit(b).perDay??-1)-(hit(a).perDay??-1));
   const rising=src.filter(g=>g.stats.d1>0).length;
-  label=rising+' artan · '+src.filter(g=>g.stats.d1!=null).length+' karşılaştırılabilir';
-  if(!rising)extra=info('Bu filtrelerde doğrulanmış artış yok. Ölçüm bekleyenler listenin sonunda gösterilir.');
+  label=rising+' growing · '+src.filter(g=>g.stats.d1!=null).length+' comparable';
+  if(!rising)extra=info('No confirmed growth for these filters. Games awaiting data appear last.');
  }else if(lab==='market'){
-  top=platform()+group(button('days','14','7 + 7 gün',marketDays===14)+button('days','28','14 + 14 gün',marketDays===28));
+  top=platform()+group(button('days','14','7 vs. 7 days',marketDays===14)+button('days','28','14 vs. 14 days',marketDays===28));
   const rows=marketSummary(src).filter(r=>!$('tag').value||r.tag===$('tag').value),n=marketDays/2;
   if(!rows.some(r=>r.tag===marketTag))marketTag='';
-  note='Son '+n+' gündeki yeni oyunlar önceki '+n+' günle karşılaştırılır. Pay, mekanik filtresinden önceki yeni oyun sayısına göre hesaplanır. Oyunları görmek için satıra tıkla.';
-  extra=info('İzlenen örneklemde %8 altı düşük, %8–19 orta, %20 ve üzeri yüksek yoğunluk sayılır. 10 yeni oyun gerekir. En az 3 ölçülebilir oyunun yarısı büyüyor ve yoğunluk düşük veya ortaysa “İncele” görünür.');
-  const table='<div class="mTable"><div class="mRow mHead"><span>Mekanik</span><span>Yeni</span><span>Önceki</span><span>Fark</span><span>Pay</span><span>Yoğunluk</span><span>Artan / ölçülen</span><span>Fırsat</span></div>'+rows.map(r=>'<button class="mRow '+(marketTag===r.tag?'selected':'')+'" data-f="marketTag" data-v="'+esc(r.tag)+'"><b>'+esc(r.tag)+'</b><span>'+r.n+'</span><span>'+r.before+'</span><span class="'+tone(r.n-r.before)+'">'+delta(r.n-r.before)+'</span><span>'+pct(r.share)+'</span><span>'+r.density+'</span><span>'+r.up+' / '+r.observed+'</span><span class="'+(r.signal==='İncele'?'gain':'')+'">'+r.signal+'</span></button>').join('')+'</div>';
+  note='Compare the last '+n+' days of releases with the previous '+n+' days. Share uses all new games before filtering by mechanic. Select a row to see the games.';
+  extra=info('With at least 10 releases, saturation is low below 8%, medium from 8% to under 20% and high at 20% or more. “Explore” highlights low or medium saturation when at least half of three or more measurable games are growing.');
+  const table='<div class="mTable"><div class="mRow mHead"><span>Mechanic</span><span>New</span><span>Previous</span><span>Change</span><span>Share</span><span>Saturation</span><span>Growing / measured</span><span>Opportunity</span></div>'+rows.map(r=>'<button class="mRow '+(marketTag===r.tag?'selected':'')+'" data-f="marketTag" data-v="'+esc(r.tag)+'"><b>'+esc(r.tag)+'</b><span>'+r.n+'</span><span>'+r.before+'</span><span class="'+tone(r.n-r.before)+'">'+delta(r.n-r.before)+'</span><span>'+pct(r.share)+'</span><span>'+r.density+'</span><span>'+r.up+' / '+r.observed+'</span><span class="'+(r.signal==='Explore'?'gain':'')+'">'+r.signal+'</span></button>').join('')+'</div>';
   $('labHead').innerHTML='<div class="modebar">'+top+'</div>'+info(note)+extra;
-  $('count').textContent=rows.length+' mekanik · '+src.filter(g=>recentAge(g)<n).length+' yeni kayıt';
+  $('count').textContent=rows.length+' mechanics · '+src.filter(g=>recentAge(g)<n).length+' new releases';
   list=marketTag?rows.find(r=>r.tag===marketTag)?.now||[]:[];
-  $('grid').innerHTML=(rows.length?table:info('Filtreye uygun mekanik bulunamadı.'))+(marketTag?'<strong class="subheading">'+esc(marketTag)+' · '+list.length+' yeni kayıt</strong>'+list.map(labCard).join(''):'');
+  $('grid').innerHTML=(rows.length?table:info('No mechanics match these filters.'))+(marketTag?'<strong class="subheading">'+esc(marketTag)+' · '+list.length+' new releases</strong>'+list.map(labCard).join(''):'');
   return
  }else if(lab==='soft'){
-  top=group([['','Tümü'],['limited','Sınırlı'],['added','Yeni ülkeler'],['wide','Yaygınlaşan'],['lost','Görünürlüğü azalan'],['pending','Eksik ölçüm']].map(([v,t])=>button('geo',v,t,geoFilter===v)).join(''));
-  note='6 mağazada görünürlük · 1–2 ülkede görünmek olası test işaretidir. Sınırlı görünümden 5–6 ülkeye geçenler “Yaygınlaşan” grubundadır. Kurulum ve global lansman doğrulanmaz.';
-  extra=group(button('cc','','Tüm ülkeler',!facet)+Object.keys(geoNames).map(cc=>button('cc',cc,geoNames[cc],facet===cc)).join(''))+info('Yeşil görüldü · Mor yeni ülke · Üzeri çizili görünmedi · Soluk bilinmiyor. Değişimler son iki tam kontrolü karşılaştırır.');
+  top=group([['','All'],['limited','Limited'],['added','New countries'],['wide','Expanding'],['lost','Losing visibility'],['pending','Incomplete']].map(([v,t])=>button('geo',v,t,geoFilter===v)).join(''));
+  note='Visibility across six storefronts. A listing in just one or two countries can indicate a test. “Expanding” means visibility grew from one or two countries to five or six. This does not confirm availability for installation or a global launch.';
+  extra=group(button('cc','','All countries',!facet)+Object.keys(geoNames).map(cc=>button('cc',cc,geoNames[cc],facet===cc)).join(''))+info('Green means visible, purple means newly listed, strikethrough means missing and faded means unknown. Changes compare the last two complete checks.');
   src=src.filter(g=>{
    const p=g.geo;
    if(facet&&!p?.seen.includes(facet))return false;
-   return !geoFilter||(geoFilter==='pending'?(!p||p.status==='Eksik ölçüm'):p&&(geoFilter==='limited'?p.status==='Sınırlı':geoFilter==='added'?p.added.length:geoFilter==='wide'?p.expanded:p.lost.length))
+   return !geoFilter||(geoFilter==='pending'?(!p||p.status==='Incomplete'):p&&(geoFilter==='limited'?p.status==='Limited':geoFilter==='added'?p.added.length:geoFilter==='wide'?p.expanded:p.lost.length))
   });
-  const priority=p=>!p?9:p.added.length?0:p.status==='Sınırlı'?1:p.lost.length?2:p.status==='Kısmi'?3:4;
+  const priority=p=>!p?9:p.added.length?0:p.status==='Limited'?1:p.lost.length?2:p.status==='Partial'?3:4;
   src.sort((a,b)=>priority(a.geo)-priority(b.geo)||b.released.localeCompare(a.released));
-  label=src.filter(g=>g.geo?.status==='Sınırlı').length+' sınırlı';
+  label=src.filter(g=>g.geo?.status==='Limited').length+' limited';
  }else{
-  top=group(button('folder','','Tümü',!folder)+data.folders.map(f=>button('folder',f,f,folder===f,data.games.filter(g=>g.boards.includes(f)).length)).join(''));
-  note='Bir oyunu açıp “Not ve koleksiyon” ile birden fazla klasöre ekleyebilirsin. Notların, koleksiyonların ve favorilerin bu tarayıcıda saklanır. Dosya konumu değişirse veya tarayıcı verilerini silersen bu kayıtlar görünmeyebilir.';
+  top=group(button('folder','','All',!folder)+data.folders.map(f=>button('folder',f,f,folder===f,data.games.filter(g=>g.boards.includes(f)).length)).join(''));
+  note='Open a game and choose “Notes &amp; collections” to add it to multiple folders. This browser stores your notes, collections and favorites. Moving the file or clearing browser data can make them unavailable.';
   src=src.filter(g=>folder?g.boards.includes(folder):g.boards.length||g.note.trim());
   src.sort((a,b)=>b.found.localeCompare(a.found)||b.score-a.score);
  }
  $('labHead').innerHTML='<div class="modebar">'+top+'</div>'+info(note)+extra;
  list=src;
- $('count').textContent=list.length+' oyun'+(label?'  ·  '+label:'');
+ $('count').textContent=list.length+(list.length===1?' game':' games')+(label?'  ·  '+label:'');
  $('csv').disabled=!list.length;
- $('grid').innerHTML=list.map(labCard).join('')||'<p class="empty">'+(lab==='boards'?'Koleksiyon boş. Keşfet’te bir oyun açıp “Not ve koleksiyon”u seç.':'Bu filtrelere uyan kayıt yok.')+'</p>'
+ $('grid').innerHTML=list.map(labCard).join('')||'<p class="empty">'+(lab==='boards'?'This collection is empty. Open a game in Discover and choose “Notes &amp; collections”.':'No results match these filters.')+'</p>'
 }
 function labCard(g,i){
  const more=lab==='hits'?hitSummary(g):lab==='soft'?flagCells(g.geo)+'<p class="insight">'+esc(geoText(g.geo))+'</p>':lab==='boards'?'<div class="badges">'+g.boards.map(f=>'<span class="tag">'+esc(f)+'</span>').join('')+'</div><p class="notePreview">'+esc(g.note)+'</p>':counter(g);
- return '<article tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(g.name)+'"><div class="game">'+game(g)+'<button class="fav '+(g.star?'marked':'')+'" aria-label="Favori">'+icon('star')+'</button></div>'+more+'<div class="foot">'+esc(g.store)+' · '+dt(g.released)+'<span class="score">'+esc(g.tags[0])+'</span></div></article>'
+ return '<article tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(g.name)+'"><div class="game">'+game(g)+'<button class="fav '+(g.star?'marked':'')+'" aria-label="Favorite">'+icon('star')+'</button></div>'+more+'<div class="foot">'+esc(g.store)+' · '+dt(g.released)+'<span class="score">'+esc(g.tags[0])+'</span></div></article>'
 }
 function installLab(){
  for(const name of Object.keys(views))$(name).onclick=()=>openLab(name);
@@ -577,16 +584,16 @@ function installLab(){
   const b=$('savePic');b.disabled=true;
   try{
    const ok=await browserAPI.save_picture(current.id,index);
-   b.textContent=ok?'Kaydedildi':ok===false?'Kaydedilemedi':'PNG kaydet'
-  }catch{b.textContent='Kaydedilemedi'}
-  finally{b.disabled=false;setTimeout(()=>b.textContent='PNG kaydet',2400)}
+   b.textContent=ok?'Saved':ok===false?'Save failed':'Save PNG'
+  }catch{b.textContent='Save failed'}
+  finally{b.disabled=false;setTimeout(()=>b.textContent='Save PNG',2400)}
  };
 }
 
 
 
 function detailTools(g,back){
- return '<div class="tools">'+(back?'<button id="goBack">← Geri</button>':'')+'<button id="peers">Benzer oyunlar</button><button id="editBook">Not ve koleksiyon</button><button id="research">Video ve reklam</button><button id="analysis">Analiz</button></div>'
+ return '<div class="tools">'+(back?'<button id="goBack">← Back</button>':'')+'<button id="peers">Similar games</button><button id="editBook">Notes &amp; collections</button><button id="research">Videos &amp; ads</button><button id="analysis">Analysis</button></div>'
 }
 function sheet(title,g,content){
  $('sheetBody').innerHTML='<h2>'+esc(title)+'</h2><p class="subtitle">'+esc(g.name)+' · '+esc(g.pub)+'</p>'+content;
@@ -596,18 +603,18 @@ function bindDetail(g,back){
  function move(target,from){$('sheet').close();$('dialog').close();detail(target,from)}
  if(back)$('goBack').onclick=()=>move(back,null);
  $('peers').onclick=async()=>{
-  sheet('Benzer oyunlar',g,info('Ortak mekanikler, açıklamalar ve varsa ilk ekran görüntüsünün renk dağılımı karşılaştırılır.')+'<section id="matches">Karşılaştırılıyor…</section>');
+  sheet('Similar games',g,info('Matches use shared mechanics, available text and the colors of the first screenshot when available.')+'<section id="matches">Comparing…</section>');
   const node=$('matches');
   try{
    const results=await browserAPI.related(g.id);
    const matches=results.map(r=>({...r,item:data.games.find(x=>x.id===r.id)})).filter(r=>r.item);
-   node.innerHTML=matches.map((r,i)=>'<button class="peer" data-match="'+i+'"><div class="game">'+game(r.item)+'</div><div class="signals"><b>'+esc(r.shared.join(' · ')||'Metin eşleşmesi')+'</b><small>'+esc(r.item.store)+' · Metin %'+r.text+(r.visual!=null?' · Renk %'+r.visual:'')+'</small></div></button>').join('')||info('Arşivde yeterince benzer oyun bulunamadı.');
+   node.innerHTML=matches.map((r,i)=>'<button class="peer" data-match="'+i+'"><div class="game">'+game(r.item)+'</div><div class="signals"><b>'+esc(r.shared.join(' · ')||'Text match')+'</b><small>'+esc(r.item.store)+' · Text '+r.text+'%'+(r.visual!=null?' · Color '+r.visual+'%':'')+'</small></div></button>').join('')||info('No close matches in this snapshot.');
    node.onclick=e=>{const b=e.target.closest('[data-match]');if(b)move(matches[+b.dataset.match].item,g)}
-  }catch{node.textContent='Karşılaştırma yapılamadı.'}
+  }catch{node.textContent='Could not compare games.'}
  };
  $('editBook').onclick=()=>{
   const saved=data.games.find(x=>x.id===g.id)||g;
-  sheet('Not ve koleksiyon',g,'<form id="bookForm"><div class="checks">'+data.folders.map((f,i)=>'<label><input type="checkbox" value="'+i+'" '+(saved.boards.includes(f)?'checked':'')+'>'+esc(f)+'</label>').join('')+'</div><label>Yeni koleksiyon<input type="text" id="newFolder" maxlength="50" placeholder="Örneğin, Tek dokunuşlu bulmacalar"></label><label>Notlarım<textarea id="memo" rows="6" maxlength="10000" placeholder="Mekanik, bölüm tasarımı, prototip fikri…">'+esc(saved.note)+'</textarea></label>'+info('Koleksiyonlardan çıkarmak için işaretleri kaldır. Notu da silersen kayıt kaldırılır.')+'<div class="actions"><span id="bookStatus" role="status"></span><button id="commit" class="btn primary">Kaydet</button></div></form>');
+  sheet('Notes & collections',g,'<form id="bookForm"><div class="checks">'+data.folders.map((f,i)=>'<label><input type="checkbox" value="'+i+'" '+(saved.boards.includes(f)?'checked':'')+'>'+esc(f)+'</label>').join('')+'</div><label>New collection<input type="text" id="newFolder" maxlength="50" placeholder="e.g. One-tap puzzles"></label><label>My notes<textarea id="memo" rows="6" maxlength="10000" placeholder="Mechanic, level design, prototype idea…">'+esc(saved.note)+'</textarea></label>'+info('Uncheck a collection to remove this game. Clear the note and uncheck all collections to remove the entry.')+'<div class="actions"><span id="bookStatus" role="status"></span><button id="commit" class="btn primary">Save</button></div></form>');
   const form=$('bookForm'),status=$('bookStatus'),submit=$('commit'),folders=data.folders;
   form.onsubmit=async e=>{
    e.preventDefault();if(submit.disabled)return;
@@ -619,15 +626,15 @@ function bindDetail(g,back){
     g.note=note;g.boards=names;
     await refresh(true);
     if(form.isConnected)$('sheet').close()
-   }catch{status.textContent='Kayıt tamamlanamadı.'}
+   }catch{status.textContent='Could not save changes.'}
    finally{submit.disabled=false}
   }
  };
- $('research').onclick=()=>sheet('Video ve reklam',g,resources(g));
+ $('research').onclick=()=>sheet('Videos & ads',g,resources(g));
  $('analysis').onclick=()=>{
-  const h=hit(g),detail=h.score==null?info('Günlük fark için bugünkü ve dünkü ölçümler gerekli.'):
-  '<div class="readings">'+[['Çıkıştan beri günlük ortalama',h.start,30],['Yenilik',h.age,10],['Günlük artış',h.gain,30],['Oransal büyüme',h.change,20],['Haftalık tempo',h.sustained,10]].map(([label,x,n])=>'<div class="reading">'+label+'<b>'+x+' / '+n+'</b></div>').join('')+'</div>';
-  sheet('Analiz',g,hitSummary(g)+info((isPlay(g)?'Tahmini Android indirmeleri':'iOS değerlendirmeleri · '+esc(g.stats.region||g.market))+' · Başarı olasılığını göstermez. Haftalık karşılaştırma yoksa tempo puanı 0 olur.')+detail+'<h3>Ülkelere göre görünürlük</h3>'+softDetails(g.geo))
+  const h=hit(g),detail=h.score==null?info('Daily change requires measurements for today and yesterday.'):
+  '<div class="readings">'+[['Daily average since release',h.start,30],['Recency',h.age,10],['Daily growth',h.gain,30],['Relative growth',h.change,20],['Weekly momentum',h.sustained,10]].map(([label,x,n])=>'<div class="reading">'+label+'<b>'+x+' / '+n+'</b></div>').join('')+'</div>';
+  sheet('Analysis',g,hitSummary(g)+info((isPlay(g)?'Estimated Android downloads':'iOS ratings · '+esc(g.stats.region||g.market))+' · This score does not predict success. Weekly momentum scores zero when a weekly comparison is unavailable.')+detail+'<h3>Visibility by country</h3>'+softDetails(g.geo))
  };
 }
 function resources(g){
@@ -636,11 +643,11 @@ function resources(g){
  ['YouTube Gameplay','https://www.youtube.com/results?search_query='+query],
  ['YouTube Shorts','https://www.youtube.com/results?search_query='+query+'%20%23shorts'],
  ['TikTok','https://www.tiktok.com/search?q='+query],
- ['Meta Reklam Kütüphanesi','https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&q='+enc(g.name)+'&search_type=keyword_unordered'],
+ ['Meta Ad Library','https://www.facebook.com/ads/library/?active_status=all&ad_type=all&country=ALL&q='+enc(g.name)+'&search_type=keyword_unordered'],
  ['Google Ads Transparency','https://adstransparency.google.com/?region=anywhere'],
  ['AppMagic','https://appmagic.rocks/'+(isPlay(g)?'google-play':'iphone')+'/'+enc(g.name)+'/'+enc(g.id.slice(1))]
  ];
- return '<div class="resources">'+links.map(([label,url])=>'<a class="btn" target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+label+icon('go')+'</a>').join('')+'</div>'+info('Bağlantılar tarayıcıda açılır. Google Ads’te yayıncıyı ara. Yeni oyunlar henüz listelenmemiş olabilir. Bazı siteler giriş isteyebilir.')+'<label>Yayıncı<input type="text" readonly value="'+esc(g.pub)+'"></label>'
+ return '<div class="resources">'+links.map(([label,url])=>'<a class="btn" target="_blank" rel="noopener noreferrer" href="'+esc(url)+'">'+label+icon('go')+'</a>').join('')+'</div>'+info('Links open in your browser. Search Google Ads by publisher. New games may take time to appear. Some sites require sign-in.')+'<label>Publisher<input type="text" readonly value="'+esc(g.pub)+'"></label>'
 }
 
 
@@ -650,14 +657,14 @@ function render(){
  const q=$('q').value.toLowerCase().trim(),p=+$('period').value,tag=$('tag').value,store=$('store').value,order=$('order').value;
  list=data.games.filter(g=>(!fav||g.star)&&(fav||(p?(Date.parse(data.day)-Date.parse(g.released))/86400000<p:g.found===data.day))&&(!store||g.store===store)&&(!tag||g.tags.includes(tag))&&g.score>=+$('min').value&&(!q||[g.name,g.pub,...g.tags].join(' ').toLowerCase().includes(q)));
  list.sort((a,b)=>(order=='score'?b.score-a.score:order=='found'?b.found.localeCompare(a.found):0)||b.released.localeCompare(a.released)||b.score-a.score||a.name.localeCompare(b.name));
- $('count').textContent=list.length+' '+(fav?'favori':+$('min').value?'aday':'kayıt');$('csv').disabled=!list.length;
- $('grid').innerHTML=list.map((g,i)=>'<article tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(g.name)+'"><div class="game">'+game(g)+'<button class="fav '+(g.star?'marked':'')+'" aria-label="'+(g.star?'Favorilerden çıkar':'Favorilere ekle')+'">'+icon('star')+'</button></div><div class="badges">'+g.tags.map(t=>'<span class="tag">'+esc(t)+'</span>').join('')+'</div>'+counter(g)+'<div class="foot"><span class="platform">'+icon('phone')+esc(g.store)+'</span>· '+dt(g.released)+'<span class="score '+(g.score>=70?'high':'')+'" title="Hybrid casual uygunluk puanı">'+icon('score')+g.score+' / 100</span></div></article>').join('')||'<p class="empty">'+(fav?'Bu filtrelere uyan favori yok. Oyunları yıldızla kaydedebilirsin.':data.running?'Tarama sürüyor. Sonuçlar otomatik olarak gelecek.':'Eşleşen oyun yok. Tarih aralığını genişletmeyi veya puan filtresini değiştirmeyi dene.')+'</p>';
+ $('count').textContent=list.length+' '+(fav?'favorite':+$('min').value?'candidate':'game')+(list.length===1?'':'s');$('csv').disabled=!list.length;
+ $('grid').innerHTML=list.map((g,i)=>'<article tabindex="0" role="button" data-i="'+i+'" aria-label="'+esc(g.name)+'"><div class="game">'+game(g)+'<button class="fav '+(g.star?'marked':'')+'" aria-label="'+(g.star?'Remove from favorites':'Add to favorites')+'">'+icon('star')+'</button></div><div class="badges">'+g.tags.map(t=>'<span class="tag">'+esc(t)+'</span>').join('')+'</div>'+counter(g)+'<div class="foot"><span class="platform">'+icon('phone')+esc(g.store)+'</span>· '+dt(g.released)+'<span class="score '+(g.score>=70?'high':'')+'" title="Hybrid casual fit score">'+icon('score')+g.score+' / 100</span></div></article>').join('')||'<p class="empty">'+(fav?'No favorites match these filters. Select the star on a game to save it.':data.running?'Scan in progress. Results will appear automatically.':'No matching games. Try a wider date range or lower the score filter.')+'</p>';
 }
 Object.assign(paths,{left:'M15 5 8 12l7 7',right:'M9 5l7 7-7 7',plus:'M4 12h16M12 4v16',minus:'M4 12h16',sun:'M17 12a5 5 0 1 1-10 0 5 5 0 1 1 10 0M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1',moon:'M21 13a9 9 0 1 1-10-10 8 8 0 0 0 10 10Z'});
 function syncTheme(){
  const night=document.documentElement.dataset.theme==='dark';
  $('theme').innerHTML=icon(night?'sun':'moon');
- $('theme').title=night?'Açık temaya geç':'Koyu temaya geç';
+ $('theme').title=night?'Switch to light mode':'Switch to dark mode';
  $('theme').setAttribute('aria-label',$('theme').title);
 }
 syncTheme();
@@ -669,8 +676,8 @@ $('theme').onclick=async()=>{
 };
 function detail(g,back=null){
  const link=(g.store=='iOS'?'App Store':'Google Play');
- const gallery=g.shots.length?'<div class="shotTitle">Oyun görselleri <small>· '+g.shots.length+'</small><button class="arrow push" id="back" aria-label="Önceki görseller">'+icon('left')+'</button><button class="arrow" id="forward" aria-label="Sonraki görseller">'+icon('right')+'</button></div><div class="shots" id="shots">'+g.shots.map((s,i)=>'<button aria-label="'+(i+1)+'. görseli büyüt" title="Büyüt" data-shot="'+i+'"><img src="'+esc(s)+'" draggable="false" alt="Görsel '+(i+1)+'"></button>').join('')+'</div>':'<p class="block">Bu kayıt için oyun görseli bulunamadı.</p>';
- modal('<div class="game modal">'+game(g)+'<a class="btn primary" target="_blank" rel="noopener noreferrer" href="'+esc(storePage(g))+'">'+link+icon('go')+'</a></div><div class="facts"><b>'+esc(g.store)+' · '+esc(g.genre)+' · '+esc(g.market)+'</b><span>Çıkış '+dt(g.released)+'</span><span>İlk keşif '+dt(g.found)+'</span></div>'+detailTools(g,back)+detailMetrics(g)+'<div class="evidence"><div class="badges"><span class="score '+(g.score>=70?'high':'')+'">'+icon('score')+g.score+' / 100</span>'+g.tags.map(t=>'<span class="tag">'+esc(t)+'</span>').join('')+'</div><p>'+esc(g.reasons.join(' • ')||'Belirgin işaret bulunamadı.')+'</p></div>'+gallery+'<details open><summary>Mağaza açıklaması</summary><p style="white-space:pre-line">'+esc(g.desc||'Açıklama için mağaza bağlantısını aç.')+'</p></details>');
+ const gallery=g.shots.length?'<div class="shotTitle">Screenshots <small>· '+g.shots.length+'</small><button class="arrow push" id="back" aria-label="Previous screenshots">'+icon('left')+'</button><button class="arrow" id="forward" aria-label="Next screenshots">'+icon('right')+'</button></div><div class="shots" id="shots">'+g.shots.map((s,i)=>'<button aria-label="Enlarge screenshot '+(i+1)+'" title="Enlarge" data-shot="'+i+'"><img src="'+esc(s)+'" draggable="false" alt="Screenshot '+(i+1)+'"></button>').join('')+'</div>':'<p class="block">No screenshots available for this game.</p>';
+ modal('<div class="game modal">'+game(g)+'<a class="btn primary" target="_blank" rel="noopener noreferrer" href="'+esc(storePage(g))+'">'+link+icon('go')+'</a></div><div class="facts"><b>'+esc(g.store)+' · '+esc(g.genre)+' · '+esc(g.market)+'</b><span>Released '+dt(g.released)+'</span><span>First seen '+dt(g.found)+'</span></div>'+detailTools(g,back)+detailMetrics(g)+'<div class="evidence"><div class="badges"><span class="score '+(g.score>=70?'high':'')+'">'+icon('score')+g.score+' / 100</span>'+g.tags.map(t=>'<span class="tag">'+esc(t)+'</span>').join('')+'</div><p>'+esc(g.reasons.join(' • ')||'No clear signals found.')+'</p></div>'+gallery+'<details open><summary>Store description</summary><p style="white-space:pre-line">'+esc(g.desc||'Open the store listing to read the description.')+'</p></details>');
  bindDetail(g,back);
  if(!g.shots.length)return;
  const shots=$('shots');
@@ -720,7 +727,7 @@ function showShot(n){
  $('counter').textContent=(index+1)+' / '+count;
  const small=current.shots[index],big=fullSize(small);
  large.alt=current.name+' · '+(index+1);large.style.visibility='hidden';
- $('notice').textContent='Görsel yükleniyor…';
+ $('notice').textContent='Loading screenshot…';
  let high=false;
  function load(src,isBig){
   const pic=new Image();
@@ -732,7 +739,7 @@ function showShot(n){
   pic.onerror=()=>{
    if(id!==serial||high)return;
    if(isBig && small!==big){load(small,false);return}
-   $('notice').textContent='Görsel yüklenemedi. İnternet bağlantısını kontrol et.';
+   $('notice').textContent='Could not load this image. Check your connection.';
   };
   pic.src=src;
  }
@@ -793,30 +800,30 @@ window.addEventListener('resize',fit);
 $('grid').onclick=async e=>{let card=e.target.closest('article');if(!card)return;let g=list[+card.dataset.i];if(e.target.closest('button')){await post('/star/'+g.id);await refresh(true)}else detail(g)};
 $('grid').onkeydown=e=>{if(e.target.tagName=='ARTICLE'&&['Enter',' '].includes(e.key)){e.preventDefault();e.target.click()}};
 function reset(){if(lab){openLab(lab);return}$('onlyUp').checked=false;$('ranking').value='d1';for(let k of ['q','store','tag'])$(k).value='';$('period').value='7';$('min').value=fav?'0':'50';$('period').hidden=fav;$('order').value='date';render()}
-function tab(v){clearLab();trends=false;document.body.classList.remove('trending');$('rise').classList.remove('on');fav=v;$('stars').classList.toggle('on',v);$('all').classList.toggle('on',!v);$('heading').textContent=v?'Favoriler':'Oyun keşfi';reset()}
+function tab(v){clearLab();trends=false;document.body.classList.remove('trending');$('rise').classList.remove('on');fav=v;$('stars').classList.toggle('on',v);$('all').classList.toggle('on',!v);$('heading').textContent=v?'Favorites':'Discover games';reset()}
 $('reset').onclick=reset;$('all').onclick=()=>tab(false);$('stars').onclick=()=>tab(true);
 for(let k of ['q','store','period','tag','min','order'])$(k).oninput=render;
-$('why').onclick=()=>modal('<h2>Uygunluk puanı</h2><p class="block">Puan, oyun adı ve mağaza açıklamasındaki işaretlerden hesaplanır. Tür tahminidir. 50 ve üstü aday, 70 ve üstü güçlü aday sayılır.</p><p class="block">Temel mekanik 28, basit kontrol 14, geliştirme veya kilit açma 20, bölüm ilerlemesi 10, günlük içerik 9, bilinen yayıncı 12 puan getirir. Google Play’de satın alma ve reklam bilgisi varsa 6 ve 5 puan eklenir.</p><p class="block">Spor, kelime ve benzeri kategorilerde puan düşer. Mekanik veya ek ilerleme, etkinlik, yayıncı ve satın alma işaretleri yetersizse sonuç 49 ile sınırlanır. Açıklama dili ve eksik bilgiler sonucu etkileyebilir.</p><p>Her mağaza kaydı ayrı listelenir. Ülke kodu, kaydın bulunduğu mağazayı gösterir. Tek başına soft launch kanıtı değildir.</p>');
-$('historyBtn').onclick=$('status').onclick=()=>modal('<h2>Tarama geçmişi</h2><p class="block">Bu sayfa dosyaya aktarılan son sonuçları gösterir. Dosyayı yenile düğmesi güncellenmiş HTML dosyasını yeniden açar. Başka bir bilgisayara gönderilen kopya kendiliğinden güncellenmez. Apple’ın ülke akışları, yayıncıları ve aramaları ile Google Play’in yayıncı ve kategori sayfaları taranır. Son 30 günün kayıtları değerlendirilir.</p>'+data.scans.map((s,i)=>'<div class="entry"><b>'+stamp(s.start)+' · '+esc(!s.finish&&!data.running?'Kesildi':s.status)+'</b><p>'+s.info.new+' yeni aday &nbsp; · &nbsp; '+s.info.ios+' iOS ve '+s.info.android+' Android kaydı</p><small>'+s.info.iosCalls+' Apple keşif isteği · '+s.info.lists+' Play listesi · '+s.info.details+' Play detayı · '+(s.info.undated||0)+' tarihsiz</small>'+(s.info.playSamples!==undefined?'<p>Tarama ölçümleri · '+s.info.playSamples+' Android, '+s.info.appleSamples+' iOS</p>':'')+(s.info.markets!==undefined?'<small>Ülke kontrolleri · '+s.info.markets+' yanıt, '+s.info.marketErrors+' belirsiz</small>':'')+(s.info.failed?'<details><summary>'+s.info.failed+' kaynak uyarısı</summary>'+s.info.issues.map(esc).join('<br>')+'</details>':'')+'</div>').join(''));
-function error(){ $('error').hidden=false;$('error').textContent='İşlem tamamlanamadı. Tarayıcı depolama ayarlarını ve boş alanı kontrol et.'}
+$('why').onclick=()=>modal('<h2>Genre fit score</h2><p class="block">The score estimates hybrid casual fit from the store listing. Games scoring 50+ are candidates and 70+ are strong candidates.</p><p class="block">Core mechanics add 28 points, simple controls 14, upgrades or unlocks 20, level progression 10, daily content or competition 9 and a tracked publisher 12. Google Play listings can earn 6 for in-app purchases and 5 for ads.</p><p class="block">Some categories, including sports and word games, lose 42 points. Weak evidence caps the score at 49. Language and missing store data can affect the result. Each platform has a separate listing. A storefront code alone does not establish a soft launch.</p>');
+$('historyBtn').onclick=$('status').onclick=()=>modal('<h2>Scan history</h2><p class="block">This file contains a snapshot of releases from the last 30 days. Reload file reopens the same copy. Downloaded files do not update automatically. <a href="https://yavuz-inanc.github.io/hybrid-casual-radar/" target="_blank" rel="noopener noreferrer">Open the live dashboard</a> for the latest scan.</p>'+data.scans.map((s,i)=>'<div class="entry"><b>'+stamp(s.start)+' · '+esc(!s.finish&&!data.running?'Interrupted':s.status)+'</b><p>'+s.info.new+' new candidates &nbsp; · &nbsp; '+s.info.ios+' iOS and '+s.info.android+' Android listings</p><small>'+s.info.iosCalls+' Apple discovery requests · '+s.info.lists+' Play lists · '+s.info.details+' Play detail pages · '+(s.info.undated||0)+' undated</small>'+(s.info.playSamples!==undefined?'<p>Measurements · '+s.info.playSamples+' Android, '+s.info.appleSamples+' iOS</p>':'')+(s.info.markets!==undefined?'<small>Country checks · '+s.info.markets+' responses, '+s.info.marketErrors+' unknown</small>':'')+(s.info.failed?'<details><summary>'+s.info.failed+' source warnings</summary>'+s.info.issues.map(esc).join('<br>')+'</details>':'')+'</div>').join(''));
+function error(){ $('error').hidden=false;$('error').textContent='Could not complete this action. Check browser storage permissions and free space.'}
 async function post(url){
  try{await browserAPI.favorite(url.slice(6))}catch{error()}
 }
 async function refresh(force=false){
  try{data=await browserAPI.state();$('error').hidden=true;
  let s=data.scans[0],run=data.running||waiting;
- $('scan').disabled=run;$('scan').classList.toggle('spin',run);$('scan').innerHTML=live?icon('down')+'HTML indir':icon('refresh')+(run?'Taranıyor…':'Dosyayı yenile');
- $('status').innerHTML='<i class="dot '+(s&&!run&&s.status!='Tamamlandı'?'warn':'')+'"></i>'+(run?(s?.info.step==='Ülkeler kontrol ediliyor'?'Ülkeler kontrol ediliyor · ':s?.info.step==='Sayaçlar güncelleniyor'?'Sayaçlar güncelleniyor · ':'Tarama sürüyor · ')+(s?.info.new||0)+' yeni aday':s?'Son tarama '+stamp(s.finish||s.start)+' · '+esc(!s.finish?'Kesildi':s.status)+' · '+s.info.new+' yeni aday':(live?'Son güncelleme · ':'Arşiv · ')+dt(data.day)+' · '+data.games.length+' oyun');
+ $('scan').disabled=run;$('scan').classList.toggle('spin',run);$('scan').innerHTML=live?icon('down')+'Download HTML':icon('refresh')+(run?'Scanning…':'Reload file');
+ $('status').innerHTML='<i class="dot '+(s&&!run&&s.status!='Completed'?'warn':'')+'"></i>'+(run?(s?.info.step==='Checking countries'?'Checking countries · ':s?.info.step==='Updating metrics'?'Updating metrics · ':'Scan in progress · ')+(s?.info.new||0)+' new candidates':s?'Last scan '+stamp(s.finish||s.start)+' · '+esc(!s.finish?'Interrupted':s.status)+' · '+s.info.new+' new candidates':(live?'Last updated · ':'Snapshot · ')+dt(data.day)+' · '+data.games.length+' games');
  let key=[s?.info.markets,s?.info.playSamples,s?.info.appleSamples,s?.id,s?.finish,data.games.length,data.day,data.games.filter(g=>g.star).length].join('/');
- if(force||prev!=key){prev=key;let old=$('tag').value;$('tag').innerHTML='<option value="">Tüm mekanikler</option>'+[...new Set(data.games.flatMap(g=>g.tags))].sort().map(t=>'<option>'+esc(t)+'</option>').join('');$('tag').value=old;render()}
+ if(force||prev!=key){prev=key;let old=$('tag').value;$('tag').innerHTML='<option value="">All mechanics</option>'+[...new Set(data.games.flatMap(g=>g.tags))].sort().map(t=>'<option>'+esc(t)+'</option>').join('');$('tag').value=old;render()}
  }catch(e){error()}
 }
 if(live){
- $('scan').title='Güncel HTML dosyasını indir';
+ $('scan').title='Download the latest HTML snapshot';
  $('scan').onclick=()=>location.href='https://github.com/yavuz-inanc/hybrid-casual-radar/releases/latest/download/HybridCasualRadar.html';
- $('historyBtn').onclick=$('status').onclick=()=>modal('<h2>Günlük tarama</h2><p class="block">App Store ve Google Play taraması her gün Türkiye saatiyle 09.00 için planlanır. Son 30 günde çıkan oyunlar gösterilir.</p><p class="block">Son güncelleme · '+dt(data.day)+' · '+data.games.length+' oyun</p><p class="block">İndirdiğiniz HTML o günün verilerini saklar. Güncel oyunlar için bu sayfayı yenileyin.</p>');
+ $('historyBtn').onclick=$('status').onclick=()=>modal('<h2>Daily scan</h2><p class="block">GitHub Actions scans the App Store and Google Play daily at 09:00 Istanbul time. The dashboard covers the last 30 days of releases.</p><p class="block">Last updated · '+dt(data.day)+' · '+data.games.length+' games</p><p class="block">The downloaded file keeps a snapshot of the data. Refresh this page to see the latest games.</p>');
 }else{
- $('scan').title='En son oluşturulan dosyayı yeniden aç';
+ $('scan').title='Reopen the latest local file';
  $('scan').onclick=()=>location.reload();
 }
 function csvCell(value){
@@ -824,9 +831,9 @@ function csvCell(value){
  const guard=typeof value==='string'&&/^(?:[\t\r\n]|[\s\u0000-\u001f\u200b]*[=+@\-＝＋＠－])/.test(text);
  return (guard?"'":"")+text.replaceAll('"','""');
 }
-$('csv').onclick=async()=>{let rows=[['Oyun','Yayıncı','Platform','Çıkış','İlk keşif','Puan','Mekanik','Mağaza','Tahmini Android indirmesi','Play alt eşiği','Tahmini günlük indirme farkı','Tahmini 7 günlük indirme farkı','iOS değerlendirme ülkesi','iOS değerlendirmeleri','Günlük değerlendirme farkı','7 günlük değerlendirme farkı','Son ölçüm','Hit puanı','Ülke kontrol tarihi','Görünürlük','Görünen ülkeler','Yeni ülkeler','Koleksiyonlar'],...list.map(g=>[g.name,g.pub,g.store,g.released,g.found,g.score,g.tags.join(', '),storePage(g),...(isPlay(g)?[g.stats.total,g.stats.tier,g.stats.d1,g.stats.d7,'','','','']:['','','','',g.stats.region,g.stats.total,g.stats.d1,g.stats.d7]),g.stats.at,hit(g).score,g.geo?.stamp,g.geo?.status,g.geo?.seen.join(', '),g.geo?.added.join(', '),g.boards.join(', ')])];let csv=rows.map(row=>row.map(x=>'"'+csvCell(x)+'"').join(';')).join('\r\n');try{let ok=await browserAPI.export_csv(csv);if(ok===false)throw Error()}catch{modal('<h2>Dosya kaydedilemedi</h2><p>Yazılabilir bir konum ve .csv uzantılı bir dosya adı seç.</p>')}};
+$('csv').onclick=async()=>{let rows=[['Game','Publisher','Platform','Released','First seen','Score','Mechanic','Store','Estimated Android downloads','Play install tier','Estimated daily download change','Estimated 7-day download change','iOS ratings country','iOS ratings','Daily rating count change','7-day rating count change','Last measured','Hit score','Country check date','Visibility','Visible in','New countries','Collections'],...list.map(g=>[g.name,g.pub,g.store,g.released,g.found,g.score,g.tags.join(', '),storePage(g),...(isPlay(g)?[g.stats.total,g.stats.tier,g.stats.d1,g.stats.d7,'','','','']:['','','','',g.stats.region,g.stats.total,g.stats.d1,g.stats.d7]),g.stats.at,hit(g).score,g.geo?.stamp,g.geo?.status,g.geo?.seen.join(', '),g.geo?.added.join(', '),g.boards.join(', ')])];let csv=rows.map(row=>row.map(x=>'"'+csvCell(x)+'"').join(';')).join('\r\n');try{let ok=await browserAPI.export_csv(csv);if(ok===false)throw Error()}catch{modal('<h2>Could not save file</h2><p>Choose a writable folder and a filename ending in .csv.</p>')}};
 installLab();
 refresh(true).then(()=>{
- if(!durable){$('error').hidden=false;$('error').textContent='Tarayıcı yerel kayda izin vermiyor. Favoriler ve notlar yalnızca bu sekme açıkken tutulur.'}
+ if(!durable){$('error').hidden=false;$('error').textContent='Local storage is unavailable. Favorites and notes will only last while this tab is open.'}
 });
 </script></body></html>

@@ -127,7 +127,7 @@ def collect(platform, db, fetch, notify, error, force=False):
                     )
                     value, floor = parse_play(page)
                     if value is None and floor is None:
-                        raise ValueError("Sayaç bulunamadı")
+                        raise ValueError("Counter unavailable")
                     with db() as c:
                         count += record(c, "a" + k, cc, value, floor)
                 else:
@@ -150,9 +150,9 @@ def collect(platform, db, fetch, notify, error, force=False):
             except Exception as e:
                 error(
                     (
-                        "Play sayacı " + part[0]
+                        "Play counter " + part[0]
                         if platform == "a"
-                        else "Apple değerlendirme " + cc.upper()
+                        else "Apple ratings " + cc.upper()
                     ),
                     e,
                 )

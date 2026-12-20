@@ -247,14 +247,14 @@ def classify(g):
     reasons = []
     points = 0
     for test, score, label in [
-        (hits, 28, "Temel mekanik"),
-        (simple, 14, "Basit kontrol"),
-        (meta, 20, "Geliştirme veya kilit açma"),
-        (stages, 10, "Kademeli bölümler"),
-        (live, 9, "Günlük içerik veya rekabet"),
-        (known, 12, "Takip edilen yayıncı"),
-        (g.get("iap"), 6, "Uygulama içi satın alma"),
-        (g.get("ads"), 5, "Reklam"),
+        (hits, 28, "Core mechanic"),
+        (simple, 14, "Simple controls"),
+        (meta, 20, "Upgrades or unlocks"),
+        (stages, 10, "Level progression"),
+        (live, 9, "Daily content or competition"),
+        (known, 12, "Tracked publisher"),
+        (g.get("iap"), 6, "In-app purchases"),
+        (g.get("ads"), 5, "Ads"),
     ]:
         if test:
             points += score
@@ -276,7 +276,7 @@ def classify(g):
     ):
         points = min(points, 49)
     g.update(
-        tags=hits[:3] or ["Diğer"], score=max(0, min(100, points)), reasons=reasons
+        tags=hits[:3] or ["Other"], score=max(0, min(100, points)), reasons=reasons
     )
     return g
 
@@ -304,7 +304,7 @@ def android(pkg, market):
     if not m and "application/ld+json" in s:
         return "undated"
     if not m:
-        raise ValueError("İlk yayın tarihi okunamadı")
+        raise ValueError("Could not read the release date")
     mon, d, y = m.groups()
     released = date(
         int(y),
@@ -382,17 +382,17 @@ class Scan:
             issues=[],
             failed=0,
             undated=0,
-            step="Başlatılıyor",
+            step="Starting",
             checked=0,
         )
         self.ids = set()
         with db() as c:
             c.execute(
-                "UPDATE scans SET finish=?,status='Kesildi' WHERE finish IS NULL",
+                "UPDATE scans SET finish=?,status='Interrupted' WHERE finish IS NULL",
                 (now(),),
             )
             self.id = c.execute(
-                "INSERT INTO scans(start,status,info) VALUES(?, 'Taranıyor',?)",
+                "INSERT INTO scans(start,status,info) VALUES(?, 'Scanning',?)",
                 (now(), json.dumps(self.info)),
             ).lastrowid
 
@@ -486,7 +486,7 @@ class Scan:
                 for x in get(q)["results"]:
                     self.save(ios(x, "us"))
             except Exception as e:
-                self.error("Apple katalog", e)
+                self.error("Apple catalog", e)
                 if getattr(e, "code", 0) == 429:
                     return
 
@@ -522,7 +522,7 @@ class Scan:
                     r'href="/store/apps/details\?id=([\w.]+)"[^>]*>(.*?)</a>', s, re.S
                 )
                 if not items:
-                    raise ValueError("Liste okunamadı")
+                    raise ValueError("Could not read the listing")
                 with db() as c:
                     for k, card in items:
                         t = plain(card).lower()
@@ -584,7 +584,7 @@ class Scan:
                 **{("playSamples" if platform == "a" else "appleSamples"): count}
             )
 
-        self.update(step="Sayaçlar güncelleniyor")
+        self.update(step="Updating metrics")
         with concurrent.futures.ThreadPoolExecutor(2) as pool:
             tasks = [
                 pool.submit(
@@ -596,7 +596,7 @@ class Scan:
                 try:
                     t.result()
                 except Exception as e:
-                    self.error("Sayaç", e)
+                    self.error("Counter", e)
         with db() as c:
             counts = dict(
                 c.execute(
@@ -607,28 +607,28 @@ class Scan:
         self.update(playSamples=counts.get("a", 0), appleSamples=counts.get("i", 0))
 
     def run(self):
-        self.update(step="Mağazalar taranıyor")
+        self.update(step="Scanning stores")
         with concurrent.futures.ThreadPoolExecutor(2) as pool:
             tasks = [pool.submit(fn) for fn in [self.apple, self.play]]
             for t in tasks:
                 try:
                     t.result()
                 except Exception as e:
-                    self.error("Tarama", e)
+                    self.error("Scan", e)
         self.monitor()
-        self.update(step="Ülkeler kontrol ediliyor")
+        self.update(step="Checking countries")
         try:
             with concurrent.futures.ThreadPoolExecutor(2) as pool:
                 pics = pool.submit(studio.colors, db)
                 markets.survey(db, fetch, self.update)
                 pics.result()
         except Exception as e:
-            self.error("Pazar taraması", e)
+            self.error("Market scan", e)
         a = self.info
         status = (
-            "Tamamlandı"
+            "Completed"
             if a["iosCalls"] and a["lists"] and not a["failed"]
-            else ("Kısmi" if a["iosCalls"] or a["lists"] else "Başarısız")
+            else ("Partial" if a["iosCalls"] or a["lists"] else "Failed")
         )
         self.update(step=status)
         with db() as c:
@@ -642,7 +642,7 @@ class Scan:
                 (ago(120),),
             )
         logging.info("%s %s", status, self.info)
-        return int(status == "Başarısız")
+        return int(status == "Failed")
 
 
 def scan(refresh=False):

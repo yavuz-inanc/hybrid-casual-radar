@@ -98,7 +98,7 @@ def survey(db, fetch, notify):
                         if x.get("trackId")
                     }
                     if response.get("resultCount") != len(found):
-                        raise ValueError("Apple yanıtı eksik")
+                        raise ValueError("Incomplete Apple response")
                     result = {k: int(k in found) for k in part}
                 else:
                     pkg = part[0][1:]
@@ -161,15 +161,15 @@ def describe(records, today):
     lost = [cc for cc in COUNTRIES if prev.get(cc) == 1 and curr.get(cc) == 0]
     count = len(seen)
     status = (
-        "Eksik ölçüm"
+        "Incomplete"
         if len(curr) < len(COUNTRIES)
-        else "Görünmüyor"
+        else "Not visible"
         if count == 0
-        else "Sınırlı"
+        else "Limited"
         if count <= 2
-        else "Kısmi"
+        else "Partial"
         if count <= 4
-        else "Yaygın"
+        else "Widespread"
     )
     limited = [
         d
@@ -185,7 +185,7 @@ def describe(records, today):
         lost=lost,
         status=status,
         since=min(limited) if limited else None,
-        expanded=bool(limited and count >= 5 and status == "Yaygın"),
+        expanded=bool(limited and count >= 5 and status == "Widespread"),
         fresh=last == today,
         timeline=[
             [d, [cc for cc in COUNTRIES if daily[d].get(cc) == 1], len(daily[d])]

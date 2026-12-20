@@ -10,7 +10,13 @@ from pathlib import Path
 import markets
 import metrics
 import radar
-from render import DEFAULT_FOLDERS, render_page, share_snapshot, store_metadata
+from render import (
+    LEGACY_LABELS,
+    DEFAULT_FOLDERS,
+    render_page,
+    share_snapshot,
+    store_metadata,
+)
 
 HERE = Path(__file__).resolve().parent
 TARGET = HERE.parent / "outputs" / "HybridCasualRadar.html"
@@ -20,7 +26,7 @@ def snapshot():
     with radar.db() as c:
         c.execute("BEGIN")
         latest = c.execute(
-            "SELECT finish FROM scans WHERE status IN ('Tamamlandı','Kısmi') AND finish IS NOT NULL ORDER BY id DESC LIMIT 1"
+            "SELECT finish FROM scans WHERE status IN ('Completed','Partial','Tamamlandı','Kısmi') AND finish IS NOT NULL ORDER BY id DESC LIMIT 1"
         ).fetchone()
         today = latest[0][:10] if latest else radar.day()
         history = []
@@ -35,7 +41,7 @@ def snapshot():
                     id=r["id"],
                     start=r["start"],
                     finish=r["finish"],
-                    status=r["status"],
+                    status=LEGACY_LABELS.get(r["status"], r["status"]),
                     info=clean,
                 )
             )
@@ -55,7 +61,7 @@ def snapshot():
             for key, bins in c.execute("SELECT game,bins FROM palette")
         }
     if not games:
-        raise ValueError("Oyun verisi yok")
+        raise ValueError("No game data available")
     for item in games:
         if item["id"] in palettes:
             item["palette"] = palettes[item["id"]]
@@ -73,7 +79,7 @@ def publish(*, share=False):
     ) as tmp:
         tmp.write(html)
     os.replace(tmp.name, TARGET)
-    logging.info("HTML güncellendi • %s", TARGET.name)
+    logging.info("HTML updated • %s", TARGET.name)
 
 
 def notice(message):
@@ -87,12 +93,10 @@ if __name__ == "__main__":
     try:
         if "--publish" not in sys.argv:
             if radar.busy():
-                notice(
-                    "Bir tarama sürüyor. Tamamlanınca HTML dosyasını yenileyebilirsin."
-                )
+                notice("A scan is in progress. Reload the HTML file when it finishes.")
                 sys.exit(0)
             if radar.scan(True):
-                notice("Mağazalara ulaşılamadı. Önceki dosya korundu.")
+                notice("Could not reach the stores. The previous file is unchanged.")
                 sys.exit(1)
         publish(share="--share" in sys.argv)
         if "--open" in sys.argv:
@@ -101,11 +105,9 @@ if __name__ == "__main__":
             webbrowser.open(TARGET.resolve().as_uri())
     except Exception:
         print(
-            "HTML güncellenemedi. Ayrıntılar data/radar.log dosyasında.",
+            "Could not update the HTML file. See data/radar.log for details.",
             file=sys.stderr,
         )
-        logging.exception("HTML güncelleme")
-        notice(
-            "Güncelleme tamamlanamadı. Ayrıntılar data klasöründeki radar.log dosyasında."
-        )
+        logging.exception("HTML update")
+        notice("Update failed. See data/radar.log for details.")
         sys.exit(1)

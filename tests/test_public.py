@@ -5,7 +5,7 @@ import re
 import unittest
 from pathlib import Path
 
-from render import DEFAULT_FOLDERS, render_page, share_snapshot
+from render import DEFAULT_FOLDERS, render_page, share_snapshot, store_metadata
 from store_io import ART, STORES, StoreRedirect, checked
 
 PAGE = Path(__file__).resolve().parents[1] / "HybridCasualRadar.html"
@@ -16,12 +16,29 @@ def embedded(text):
 
 
 class PublicPageTests(unittest.TestCase):
+    def test_localized_listing(self):
+        game = dict(embedded(PAGE.read_text("utf8"))["games"][0])
+        game.update(
+            genre="Jogos, Ação, Quebra-cabeça",
+            tags=["Diğer"],
+            reasons=["Temel mekanik"],
+            name="Örnek",
+        )
+        row = store_metadata(game)
+        self.assertEqual(row["genre"], "Action, Puzzle")
+        self.assertEqual(row["name"], game["name"])
+        self.assertEqual(row["tags"], ["Other"])
+        self.assertEqual(row["reasons"], ["Core mechanic"])
+        game["genre"] = "Spiele, Brettspiele, Karten"
+        self.assertEqual(store_metadata(game)["genre"], "Board, Card")
+
     def test_metadata_only(self):
         payload = embedded(PAGE.read_text("utf8"))
         self.assertEqual(payload["scans"], [])
         self.assertEqual(payload["folders"], DEFAULT_FOLDERS)
         self.assertGreater(len(payload["games"]), 0)
         for g in payload["games"]:
+            self.assertTrue(g["tags"])
             self.assertEqual(g["desc"], "")
             self.assertFalse({"note", "boards", "star", "email", "path"} & set(g))
             self.assertTrue(not g["stats"]["at"] or len(g["stats"]["at"]) == 10)
@@ -45,7 +62,7 @@ class PublicPageTests(unittest.TestCase):
         )
 
     def test_json_is_data(self):
-        sample = {"name": '<label> & "Türkçe" </script>'}
+        sample = {"name": '<label> & "Café" </script>'}
         page = render_page(sample)
         self.assertEqual(page.count("</script>"), 2)
         self.assertEqual(embedded(page), sample)

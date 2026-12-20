@@ -23,10 +23,10 @@ def checked(url, allowed):
         or "\\" in url
         or any(ord(c) < 33 or ord(c) == 127 for c in url)
     ):
-        raise ValueError("Geçersiz adres")
+        raise ValueError("Invalid URL")
     parts = urlsplit(url)
     if parts.scheme != "https" or parts.netloc.lower() not in allowed:
-        raise ValueError("Bu mağaza adresine izin verilmiyor")
+        raise ValueError("Store URL not allowed")
     return url
 
 
@@ -54,8 +54,8 @@ def download(url, *, image=False):
     ) as r:
         checked(r.geturl(), allowed)
         if image and not r.headers.get_content_type().startswith("image/"):
-            raise ValueError("Görsel yanıtı bekleniyordu")
+            raise ValueError("Expected an image")
         data = r.read(limit + 1)
         if len(data) > limit:
-            raise ValueError("Yanıt boyutu sınırı aşıldı")
+            raise ValueError("Response size limit exceeded")
         return data
