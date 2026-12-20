@@ -1,4 +1,5 @@
 # Private local state and generated exports
+_site/
 data/
 outputs/
 previous/
